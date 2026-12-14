@@ -11,8 +11,10 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://pier21q.github.io/bonus-buddy/">
 <meta property="og:title" content="Apri buddy con il mio codice e ricevi 50 €">
-<meta property="og:description" content="Codice invito B2601MBUDF9CIO. Canone 0 €, una spesa da 10 € entro 30 giorni, e poi ricevi anche il tuo codice.">
-<meta property="og:image" content="https://pier21q.github.io/bonus-buddy/anteprima.jpg">
+<meta property="og:description" content="Codice invito B2601MBUDF9CIO. Per chi non ha avuto rapporti con UniCredit dal 2020: canone 0 €, paghi almeno 10 € con la carta entro 30 giorni e ricevi 50 €.">
+<meta property="og:site_name" content="Invito buddy">
+<meta property="og:image:alt" content="Carta invito con 50,00 € di bonus e il codice B2601MBUDF9CIO">
+<meta property="og:image" content="https://pier21q.github.io/bonus-buddy/anteprima.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -66,7 +68,7 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 
 /* nav */
 .nav{position:sticky;top:0;z-index:20;padding:14px max(5vw,16px);transition:padding .25s var(--ease),background-color .25s,border-color .25s;border-bottom:1px solid transparent}
-.nav.s{padding-block:9px;background:light-dark(rgb(255 255 255/.72),rgb(10 12 16/.7));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border-color:var(--line)}
+.nav.s{padding-block:9px;background:rgb(255 255 255/.85);background:light-dark(rgb(255 255 255/.72),rgb(10 12 16/.7));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:16px}
 .brand{font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;text-decoration:none}
 .brand i{width:28px;height:28px;border-radius:9px;background:var(--night);display:grid;place-items:center;color:#fff;font:700 15px var(--sans);font-style:normal;box-shadow:inset 0 0 0 1px rgb(255 255 255/.15)}
@@ -144,29 +146,32 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 /* guide: tabs + phone */
 .guide{background:var(--bg2)}
 .gwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(32px,5vw,80px);align-items:start;margin-top:clamp(32px,5vw,56px)}
-.tabs{display:grid;gap:6px}
-.tab{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 14px;padding:16px 18px;border-radius:18px;transition:background-color .2s,box-shadow .25s var(--ease)}
-.tab:focus-visible{outline:2.5px solid var(--acc2);outline-offset:2px}
-.tab .k{grid-row:span 2;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font:600 14px var(--mono);background:var(--bg);border:1px solid var(--line);color:var(--soft);transition:background-color .2s,color .2s}
-.tab b{font-weight:600;font-size:18px;letter-spacing:-.01em;align-self:center}
-.tab .x{grid-column:2;color:var(--soft);font-size:16px;display:none}
+.tabs{display:grid;gap:6px;list-style:none;margin:0;padding:0}
+.tab{border-radius:18px;transition:background-color .2s,box-shadow .25s var(--ease)}
+.tb{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center;padding:14px 18px;border-radius:18px}
+.tb:focus-visible{outline:2.5px solid var(--acc2);outline-offset:2px}
+.tab .k{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font:600 14px var(--mono);background:var(--bg);border:1px solid var(--line);color:var(--soft);transition:background-color .2s,color .2s}
+.tab b{font-weight:600;font-size:18px;letter-spacing:-.01em}
+.tab .x{color:var(--soft);font-size:16px;padding:0 18px 16px 72px}
+.js .tab:not(.on) .x{display:none}
 .tab .x .w{display:block;margin-top:10px;padding:10px 12px;border-radius:12px;background:rgb(51 88 255/.1);color:var(--ink);font-size:15px}
 .tab .x a{font-weight:600;color:var(--acc2)}
-.tab[aria-selected=true]{background:var(--bg);box-shadow:0 12px 30px -18px rgb(10 12 16/.3)}
-.tab[aria-selected=true] .k{background:var(--acc);border-color:var(--acc);color:#fff}
-.tab[aria-selected=true] .x{display:block}
-@media(hover:hover) and (pointer:fine){.tab:hover:not([aria-selected=true]){background:light-dark(rgb(10 12 16/.04),rgb(255 255 255/.04))}}
-.pcol{position:sticky;top:96px;display:grid;justify-items:center;gap:16px}
+.tab.on{background:var(--bg);box-shadow:0 12px 30px -18px rgb(10 12 16/.3)}
+.tab.on .k{background:var(--acc);border-color:var(--acc);color:#fff}
+@media(hover:hover) and (pointer:fine){.tab:not(.on):hover{background:rgb(10 12 16/.04);background:light-dark(rgb(10 12 16/.04),rgb(255 255 255/.04))}}
+.pcol{display:none}
+.js .pcol{position:sticky;top:96px;display:grid;justify-items:center;gap:16px}
 .pnav{display:flex;gap:8px;align-items:center}
-.pnav button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--bg)}
+.pnav button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgb(10 12 16/.35);border:1px solid light-dark(rgb(10 12 16/.35),rgb(255 255 255/.35));background:var(--bg)}
 .pnav button:focus-visible{outline:2.5px solid var(--acc2);outline-offset:3px}
 .pnav span{font:500 14px var(--mono);color:var(--soft);min-width:56px;text-align:center}
 @media(max-width:860px){
  .gwrap{grid-template-columns:minmax(0,1fr)}
- .pcol{position:static;order:-1}
+ .js .pcol{position:static;order:-1}
  .tabs{grid-auto-flow:column;grid-auto-columns:minmax(80%,1fr);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
- .tab{scroll-snap-align:start;background:var(--bg);align-content:start}
- .tab .x{display:block}
+ .tab{scroll-snap-align:start;background:var(--bg)}
+ .js .tab:not(.on) .x{display:block}
+ .tab .x{padding-left:18px}
 }
 
 /* phone */
@@ -237,7 +242,9 @@ input[type=range]{width:100%;margin:10px 0 0;accent-color:#3358ff;height:44px;cu
 
 /* no risk */
 .safe{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:start}
-.close{border-radius:28px;padding:clamp(28px,4vw,48px);background:light-dark(#eef2ff,#141a33)}
+.close{border-radius:28px;padding:clamp(28px,4vw,48px);background:#eef2ff;background:light-dark(#eef2ff,#141a33)}
+.close .warn{margin-top:14px;color:var(--ink)}
+.hnote{margin-top:16px;max-width:34em}
 .close h2 em{font-style:normal;color:var(--acc2)}
 .close p{margin-top:18px;color:var(--soft);max-width:34em}
 .cost{display:grid}
@@ -288,6 +295,14 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
 .top{position:fixed;right:16px;bottom:16px;z-index:30;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .3s var(--ease);box-shadow:0 10px 24px -12px rgb(10 12 16/.4)}
 .top.on{opacity:1;transform:none;pointer-events:auto}
 
+body:has(.top.on) .toasts{bottom:80px}
+.card :focus-visible,.calc :focus-visible,.end :focus-visible,.mv.hl :focus-visible{outline-color:#fff}
+@supports not (color:light-dark(#000,#fff)){
+ :root{--bg:#fff;--bg2:#f4f5f8;--ink:#0a0c10;--soft:#525866;--line:rgb(10 12 16/.1);--acc2:#2244e0;--ok:#0f7a4a}
+ @media(prefers-color-scheme:dark){:root{--bg:#0a0c10;--bg2:#12151b;--ink:#f2f3f6;--soft:#a3a9b6;--line:rgb(255 255 255/.1);--acc2:#7d95ff;--ok:#4ad39a}}
+}
+@supports not (overflow:clip){body{overflow-x:hidden}.card,.calc,.end{overflow:hidden}}
+@media print{.js .rv{opacity:1;filter:none;transform:none}.nav,.top,.toasts{display:none}}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -314,14 +329,15 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
    <h1 id="h1">Apri buddy con il mio codice e ricevi <em>50 €</em></h1>
   </div>
   <div class="hb">
-   <p class="lead">Apri il conto Genius buddy o la carta Genius Pay inserendo il mio codice invito, poi paga almeno 10 € con la carta entro 30 giorni. Dopo ricevi anche il tuo codice, per invitare a tua volta i tuoi amici.</p>
+   <p class="lead">Apri il conto Genius buddy o la carta Genius Pay inserendo il mio codice invito, poi paga almeno 10 € con la carta entro 30 giorni. Una volta aperto il conto ricevi anche il tuo codice, per invitare a tua volta i tuoi amici.</p>
    <div class="acts">
     <a class="btn pri mag" href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener"><span class="t">Apri il conto <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <a class="btn sec" href="#guida"><span class="t">Guarda i passaggi</span></a>
    </div>
+   <p class="note hnote">Vale se dal 2020 non hai avuto rapporti con UniCredit. Anche io ricevo 50 € per ogni amico che usa il mio codice.</p>
    <div class="trust">
     <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Canone 0 €</span>
-    <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Lo chiudi quando vuoi, gratis</span>
+    <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Chiusura gratis per legge</span>
     <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Promo fino al 20/01/27</span>
    </div>
   </div>
@@ -350,8 +366,8 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
   <h2 class="rv">Tre mosse, poi il bonus è tuo</h2>
   <div class="moves">
    <div class="mv rv" style="--d:0"><span class="n">Oggi</span><h3>Apri il conto con il mio codice</h3><p>Dall'app buddy o dal sito, senza andare in filiale. Il codice va inserito durante la richiesta.</p><span class="big">Online</span></div>
-   <div class="mv rv" style="--d:1"><span class="n">Entro 30 giorni</span><h3>Paga almeno 10 € con la carta</h3><p>Una o più spese da almeno 10 € con la carta MyOne o Genius Pay, in negozio o online.</p><span class="big">10 €</span></div>
-   <div class="mv hl rv" style="--d:2"><span class="n">Dopo la verifica</span><h3>Ricevi 50 € e il tuo codice invito</h3><p>Il bonus arriva sul conto. Circa 10 giorni dopo l'apertura trovi in app anche il tuo codice da condividere.</p><span class="big">+50 €</span></div>
+   <div class="mv rv" style="--d:1"><span class="n">Entro 30 giorni</span><h3>Paga almeno 10 € con la carta</h3><p>Una o più spese che arrivano a 10 € in tutto, con la carta MyOne o Genius Pay: in negozio, online o con il wallet.</p><span class="big">10 €</span></div>
+   <div class="mv hl rv" style="--d:2"><span class="n">Entro 90 giorni lavorativi</span><h3>Ricevi 50 € sul conto</h3><p>Il bonus arriva entro 90 giorni lavorativi dalla spesa, se il conto è ancora aperto. Il tuo codice invito lo trovi in app già circa 10 giorni dopo l'apertura.</p><span class="big">+50 €</span></div>
   </div>
  </div>
 </section>
@@ -361,7 +377,16 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
   <h2 class="rv">La guida, schermata per schermata</h2>
   <p class="lead rv" style="margin-top:16px">Tocca un passaggio per vedere cosa ti aspetta nell'app.</p>
   <div class="gwrap">
-   <div class="tabs" role="tablist" aria-label="Passaggi" id="tabs"></div>
+   <ol class="tabs" id="tabs" aria-label="Passaggi">
+    <li class="tab on"><button class="tb" type="button" aria-expanded="true" aria-controls="px1"><span class="k" aria-hidden="true">1</span><b>Scarica l'app buddy UniCredit</b></button><div class="x" id="px1">Su <a href="https://apps.apple.com/it/app/buddy-unicredit/id1254438272" target="_blank" rel="noopener">App Store <svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a> o <a href="https://play.google.com/store/apps/details?id=eu.unicredit.internet.buddybank" target="_blank" rel="noopener">Google Play <svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>. Se preferisci il computer, <a href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener">parti dal sito <svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px2"><span class="k" aria-hidden="true">2</span><b>Scegli conto o carta</b></button><div class="x" id="px2">Per il bonus valgono sia il conto Genius buddy (canone 0&nbsp;€, carta MyOne inclusa) sia la carta Genius Pay. Il conto si può cointestare, fino a 4 persone.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px3"><span class="k" aria-hidden="true">3</span><b>Inserisci il mio codice invito</b></button><div class="x" id="px3">Nel campo del codice invito scrivi o incolla <b>B2601MBUDF9CIO</b>.<span class="w">Va inserito durante la richiesta: dopo non si può più aggiungere.</span></div></li>
+    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px4"><span class="k" aria-hidden="true">4</span><b>Dati e documento</b></button><div class="x" id="px4">Nome, codice fiscale, indirizzo, telefono ed email, poi le foto di un documento italiano valido: carta d'identità elettronica, patente o passaporto.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px5"><span class="k" aria-hidden="true">5</span><b>Riconoscimento</b></button><div class="x" id="px5">Con SPID o CIE ID in pochi tocchi. Se non li hai, usi la fotocamera del telefono seguendo le istruzioni dell'app.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px6"><span class="k" aria-hidden="true">6</span><b>Firma e attiva la carta</b></button><div class="x" id="px6">Firmi il contratto in digitale seguendo l'app. A conto attivo, la carta MyOne digitale è gratis e la aggiungi subito al wallet; quella fisica costa 3,50&nbsp;€ più 5,70&nbsp;€ di spedizione.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px7"><span class="k" aria-hidden="true">7</span><b>Paga almeno 10 € entro 30 giorni</b></button><div class="x" id="px7">Con la carta MyOne o Genius Pay, entro 30 giorni dall'apertura o dall'emissione della carta: in negozio, online o con Apple Pay, Google Pay o Samsung Pay. Valgono anche più spese che insieme arrivano a 10&nbsp;€; bonifici e ricariche non contano.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px8"><span class="k" aria-hidden="true">8</span><b>Ricevi 50 € e il tuo codice</b></button><div class="x" id="px8">I 50&nbsp;€ arrivano sul conto o sulla carta entro 90 giorni lavorativi dalla spesa, solo se il conto è ancora aperto in quel momento: non chiuderlo prima.<span class="w">Il tuo codice invito lo trovi in app circa 10 giorni dopo l'apertura, da condividere con i tuoi amici.</span></div></li>
+   </ol>
    <div class="pcol">
     <div class="phone" role="img" id="phone-wrap" aria-label="Schermata illustrata del passaggio"><div class="scr" id="scr"><div class="isl"></div></div></div>
     <div class="pnav"><button type="button" id="prev" aria-label="Passaggio precedente"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span id="cnt">1 / 8</span><button type="button" id="next" aria-label="Passaggio successivo"><svg class="i" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -375,18 +400,19 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
  <div class="wrap">
   <div class="rv">
    <h2>Poi tocca a te invitare</h2>
-   <p class="lead">Quando hai completato i passaggi con il mio codice, ricevi anche tu il tuo codice invito personale. Lo condividi con i tuoi amici e ricevete 50 € a testa per ognuno che apre buddy e fa la spesa da 10 €.</p>
+   <p class="lead">Una volta aperto il conto ricevi anche tu il tuo codice invito personale. Lo condividi con i tuoi amici e ricevete 50 € a testa per ognuno che apre buddy e paga almeno 10 € con la carta.</p>
    <ul>
     <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Il codice compare nell'app circa 10 giorni dopo l'apertura del conto o della carta.</span></li>
     <li><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M7 12h4"/></svg><span>È visibile solo se il saldo contabile è almeno 0 €.</span></li>
     <li><svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><span>Massimo 5.000 € di bonus, cioè 100 amici invitati.</span></li>
+    <li><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Vale per gli amici che aprono entro il 20/01/27: i codici vengono dati fino al 17/01/27, salvo proroghe.</span></li>
    </ul>
   </div>
   <div class="calc rv" style="--d:1">
    <span style="color:#b9bfcc;font-size:15px">Quanto puoi ricevere invitando</span>
-   <div class="tot" id="tot" aria-live="polite">250 €</div>
+   <div class="tot" id="tot">250 €</div>
    <label for="amici">Amici che aprono il conto <b id="amn">5</b></label>
-   <input type="range" id="amici" min="1" max="100" value="5">
+   <input type="range" id="amici" min="1" max="100" value="5" aria-valuetext="5 amici, 250 €">
    <div class="rows" aria-hidden="true">
     <div class="rw"><span>1 amico</span><span class="tr"><i style="width:1%"></i></span><b>50 €</b></div>
     <div class="rw"><span>10 amici</span><span class="tr"><i style="width:10%"></i></span><b>500 €</b></div>
@@ -400,7 +426,8 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
  <div class="wrap safe">
   <div class="close rv">
    <h2>Non ti piace? Lo chiudi <em>gratis</em>.</h2>
-   <p>Per legge puoi chiudere un conto corrente quando vuoi, senza penali e senza spese di chiusura (art. 120-bis del Testo unico bancario). La chiusura si chiede all'assistenza buddy.</p>
+   <p>Per legge puoi chiudere un conto corrente quando vuoi, senza penali e senza spese di chiusura (art. 120-bis del Testo unico bancario).</p>
+   <p class="warn"><b>Ma aspetta il bonus.</b> I 50 € arrivano entro 90 giorni lavorativi dalla spesa e solo se il conto è ancora aperto in quel momento: se lo chiudi prima, li perdi.</p>
   </div>
   <div class="rv" style="--d:1">
    <h3 style="font-size:clamp(24px,1rem + 1vw,30px)">Quanto costa tenerlo</h3>
@@ -408,7 +435,7 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
     <div><span>Canone del conto Genius buddy</span><b class="z">0 €</b></div>
     <div><span>Carta di debito MyOne digitale</span><b class="z">0 €</b></div>
     <div><span>Bonifici SEPA online e prelievi agli ATM UniCredit</span><b class="z">0 €</b></div>
-    <div><span>Carta fisica: emissione + spedizione</span><b>3,50 € + 5,70 €</b></div>
+    <div><span>Carta fisica: emissione + spedizione</span><b>3,50&nbsp;€ + 5,70&nbsp;€</b></div>
    </div>
    <p class="note" style="margin-top:14px">Dati dal sito buddy, letti il 14/12/2026. Il resto è nel foglio informativo ufficiale.</p>
   </div>
@@ -419,9 +446,9 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
  <div class="wrap">
   <h2 class="rv">Cosa ti serve</h2>
   <div class="needs rv">
-   <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><b>Maggiorenne, residente in Italia</b><span>e non ancora cliente buddy</span></div>
+   <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><b>Maggiorenne, residente in Italia</b><span>e senza rapporti con UniCredit dal 01/01/2020</span></div>
    <div><svg class="i" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18h2"/></svg><b>Smartphone o PC</b><span>con internet, un numero di telefono e un'email</span></div>
-   <div><svg class="i" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx="8.5" cy="12" r="2.5"/><path d="M14 10h4M14 14h4"/></svg><b>Documento valido</b><span>carta d'identità elettronica, patente o passaporto (la carta cartacea non vale più dal 03/08/26)</span></div>
+   <div><svg class="i" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx="8.5" cy="12" r="2.5"/><path d="M14 10h4M14 14h4"/></svg><b>Documento italiano valido</b><span>carta d'identità elettronica, patente o passaporto (la carta cartacea non vale più dal 03/08/26)</span></div>
    <div><svg class="i" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="11" r="3"/></svg><b>SPID o CIE ID</b><span>oppure la fotocamera per il riconoscimento</span></div>
   </div>
  </div>
@@ -430,7 +457,17 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
 <section class="band" id="domande" style="padding-top:0">
  <div class="wrap">
   <h2 class="rv" style="text-align:center">Domande frequenti</h2>
-  <div class="faqw" id="faq"></div>
+  <div class="faqw" id="faq">
+   <details><summary>Chi può avere il bonus?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Chi è maggiorenne, residente in Italia e dal 01/01/2020 non ha avuto rapporti con UniCredit: non solo buddy, anche un conto UniCredit classico esclude dal bonus. Sono esclusi anche i dipendenti del gruppo UniCredit.</p></details>
+   <details><summary>Il conto ha un costo?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Il conto Genius buddy ha canone 0&nbsp;€ e la carta di debito MyOne digitale è gratis. La carta fisica costa 3,50&nbsp;€ di emissione più 5,70&nbsp;€ di spedizione. Bonifici SEPA online e prelievi agli ATM UniCredit sono a 0&nbsp;€.</p></details>
+   <details><summary>Quali spese valgono per i 10 €?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Pagamenti con la carta MyOne o Genius Pay in negozio, online o con Apple Pay, Google Pay e Samsung Pay, entro 30 giorni dall'apertura. Anche più spese, purché arrivino a 10&nbsp;€ in tutto. Bonifici, giroconti e ricariche non contano.</p></details>
+   <details><summary>Quando arriva il bonus?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Entro 90 giorni lavorativi dalla spesa, sul conto o sulla carta, a patto che siano ancora aperti e non bloccati in quel momento (Istruzioni ufficiali, paragrafo 6).</p></details>
+   <details><summary>Se poi non mi piace, chiuderlo costa?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>No. Per legge puoi chiudere il conto corrente quando vuoi, senza penali e senza spese di chiusura (art. 120-bis del Testo unico bancario). Però aspetta il bonus: arriva entro 90 giorni lavorativi dalla spesa e solo se il conto è ancora aperto.</p></details>
+   <details><summary>Anche io avrò un codice invito?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Sì. Una volta aperto il conto o la carta, circa 10 giorni dopo trovi il tuo codice nell'app (serve un saldo contabile di almeno 0&nbsp;€). Per ogni amico che lo usa e paga almeno 10&nbsp;€ con la carta ricevete 50&nbsp;€ a testa, fino a 5.000&nbsp;€. La promozione finisce il 20/01/27 e i codici vengono dati fino al 17/01/27, salvo proroghe.</p></details>
+   <details><summary>Vale anche la carta Genius Pay?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Sì, il bonus vale sia per il conto Genius buddy sia per la carta ricaricabile con IBAN Genius Pay, alle stesse condizioni.</p></details>
+   <details><summary>Ho dimenticato di inserire il codice<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Il codice va inserito durante la richiesta di apertura: dopo non si può più aggiungere.</p></details>
+   <details><summary>Tu cosa ci guadagni?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Anche io ricevo 50&nbsp;€ per ogni amico che apre il conto con il mio codice e paga almeno 10&nbsp;€ con la carta. È giusto che tu lo sappia.</p></details>
+  </div>
  </div>
 </section>
 
@@ -448,7 +485,7 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
   <div class="acts">
    <a class="btn inv mag" href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener"><span class="t">Apri il conto dal sito</span></a>
    <a class="btn sec" href="https://apps.apple.com/it/app/buddy-unicredit/id1254438272" target="_blank" rel="noopener"><span class="t">App Store</span></a>
-   <a class="btn sec" href="https://play.google.com/store/search?q=buddy%20UniCredit&amp;c=apps" target="_blank" rel="noopener"><span class="t">Google Play</span></a>
+   <a class="btn sec" href="https://play.google.com/store/apps/details?id=eu.unicredit.internet.buddybank" target="_blank" rel="noopener"><span class="t">Google Play</span></a>
   </div>
  </div>
 </section>
@@ -457,7 +494,7 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
 <footer>
  <div class="wrap">
   <p>Pagina personale di un cliente buddy che condivide il proprio codice invito. Non è un sito UniCredit e non è affiliata alla banca. Chi apre il conto con questo codice fa ricevere un bonus anche a chi l'ha condiviso.</p>
-  <p>Informazioni dalla pagina della promozione "buddy Club 100" e del conto Genius buddy su buddy.unicredit.it, lette il 14/12/2026. Fanno fede solo le <a href="https://www.unicredit.it/content/dam/ucpublic/it/footer/doc/Manifestazioni%20a%20premio/MGM_buddy_club_100-new.pdf" target="_blank" rel="noopener">Istruzioni ufficiali</a> e il foglio informativo del conto.</p>
+  <p>Informazioni dalla pagina della promozione "buddy Club 100", dalle sue Istruzioni e dalla pagina del conto Genius buddy su buddy.unicredit.it, lette il 14/12/2026. Fanno fede solo le <a href="https://www.unicredit.it/content/dam/ucpublic/it/footer/doc/Manifestazioni%20a%20premio/MGM_buddy_club_100-new.pdf" target="_blank" rel="noopener">Istruzioni ufficiali</a> e il foglio informativo del conto.</p>
  </div>
 </footer>
 
@@ -467,7 +504,6 @@ footer .wrap{display:grid;gap:10px;max-width:880px}
 <script>
 {
 const C='B2601MBUDF9CIO';
-const SITE='https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&target_tenant_code=BBB';
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const fine=matchMedia('(hover: hover) and (pointer: fine)');
 const EASE='cubic-bezier(0.22, 1, 0.36, 1)';
@@ -517,7 +553,8 @@ if(fine.matches&&!reduce.matches){
 
 /* sticky nav + back to top */
 const nav=document.getElementById('nav'),totop=document.getElementById('totop');let tk=false;
-addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{nav.classList.toggle('s',scrollY>24);totop.classList.toggle('on',scrollY>innerHeight);tk=false})},{passive:true});
+const onS=()=>{nav.classList.toggle('s',scrollY>24);totop.classList.toggle('on',scrollY>innerHeight);tk=false};
+addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(onS)},{passive:true});onS();
 totop.addEventListener('click',()=>{scrollTo({top:0,behavior:reduce.matches?'auto':'smooth'});document.querySelector('.brand').focus({preventScroll:true})});
 
 /* scroll reveal */
@@ -531,65 +568,64 @@ if('IntersectionObserver' in window&&!reduce.matches){
 const sb='<div class="sb"><span>9:41</span><i></i></div>';
 const bk='<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>';
 const scr=(h,b,f)=>`${sb}${h?`<div class="hd">${bk}${h}</div>`:''}<div class="bd">${b}</div>${f?`<div class="ft">${f}</div>`:''}`;
-const ext='<svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 const kb='<div class="kb">'+'<i></i>'.repeat(20)+'<i class="h"></i><i class="w"></i><i class="h"></i></div>';
 const S=[
- {t:'Scarica l\'app buddy UniCredit',p:`Su <a href="https://apps.apple.com/it/app/buddy-unicredit/id1254438272" target="_blank" rel="noopener">App Store ${ext}</a> o <a href="https://play.google.com/store/search?q=buddy%20UniCredit&c=apps" target="_blank" rel="noopener">Google Play ${ext}</a>. Se preferisci il computer, <a href="${SITE}" target="_blank" rel="noopener">parti dal sito ${ext}</a>.`,
+ {
   x:scr('',`<div class="f" style="margin-top:6px"><small>Cerca</small>buddy UniCredit</div><div style="display:flex;gap:12px;align-items:center;margin-top:6px"><div class="appi">b</div><div style="flex:1"><b>buddy UniCredit</b><div style="color:#6a7080">UniCredit S.p.A.</div></div><span class="pb c" style="padding:7px 14px;border-radius:99px">Ottieni</span></div><div class="shots"><i></i><i></i><i></i></div>`,'')},
- {t:'Scegli conto o carta',p:'Per il bonus valgono sia il conto Genius buddy (canone 0 €, carta MyOne inclusa) sia la carta Genius Pay. Il conto si può cointestare, fino a 4 persone.',
+ {
   x:scr('Cosa vuoi aprire?',`<div class="o on"><span class="d"></span><div><b>Conto Genius buddy</b><div class="s">Canone 0 € · carta MyOne inclusa</div></div></div><div class="o"><span class="d"></span><div><b>Carta Genius Pay</b><div class="s">Carta ricaricabile con IBAN</div></div></div><div style="margin-top:8px;font-weight:700">Intestatari</div><div style="display:flex;gap:8px"><div class="o on" style="flex:1;justify-content:center">Solo io</div><div class="o" style="flex:1;justify-content:center">Cointestato</div></div>`,'<div class="pb">Continua</div>')},
- {t:'Inserisci il mio codice invito',p:`Nel campo del codice invito scrivi o incolla <b>${C}</b>.<span class="w">Va inserito durante la richiesta: dopo non si può aggiungere e il bonus non arriva.</span>`,
+ {
   x:scr('Codice invito',`<div style="color:#6a7080">Hai un codice invito? Inseriscilo qui.</div><div class="f on"><small>Codice invito</small><b>${C}</b></div><div class="ok">Codice inserito</div>${kb}`,'')},
- {t:'Dati e documento',p:'Nome, codice fiscale, indirizzo, telefono ed email, poi le foto del documento: carta d\'identità elettronica, patente o passaporto.',
+ {
   x:scr('I tuoi dati',`<div class="f"><small>Nome e cognome</small>Giulia Bianchi</div><div class="f"><small>Codice fiscale</small>BNCGLI99A41F205X</div><div class="f"><small>Email</small>giulia@esempio.it</div><div style="font-weight:700;margin-top:4px">Documento</div><div class="dc"><div>Fronte caricato</div><div>Retro caricato</div></div>`,'<div class="pb">Avanti</div>')},
- {t:'Riconoscimento',p:'Con SPID o CIE ID in pochi tocchi. Se non li hai, usi la fotocamera del telefono seguendo le istruzioni dell\'app.',
+ {
   x:scr('Riconoscimento',`<div class="o"><span class="d"></span><b>SPID</b></div><div class="o"><span class="d"></span><b>CIE ID</b></div><div class="o on"><span class="d"></span><b>Fotocamera</b></div><div class="oval"><i></i></div><div style="text-align:center;color:#6a7080">Inquadra il viso nell'ovale</div>`,'')},
- {t:'Firma e attiva la carta',p:'Firmi il contratto in digitale seguendo l\'app. A conto attivo, la carta MyOne digitale è gratis e la aggiungi subito al wallet; quella fisica costa 3,50 € più 5,70 € di spedizione.',
+ {
   x:scr('Firma',`<div style="color:#6a7080">Inserisci il codice ricevuto via SMS</div><div class="otp"><i>4</i><i>8</i><i>1</i><i>9</i><i></i><i></i></div><div class="ok" style="justify-content:center">Contratto firmato</div><div class="cc"><i></i><div style="position:relative;z-index:1"><div style="opacity:.75;font-size:11px">Carta di debito MyOne digitale</div>•••• 4821</div></div>`,'<div class="pb">Aggiungi al wallet</div>')},
- {t:'Paga almeno 10 € entro 30 giorni',p:'Una o più transazioni da almeno 10 € con la carta MyOne o Genius Pay, entro 30 giorni dall\'apertura o dall\'emissione della carta. Ne basta una.',
+ {
   x:scr('Movimenti',`<div style="display:flex;justify-content:space-between;color:#6a7080"><span>Giorno 12 di 30</span><span>Carta MyOne</span></div><div class="bar"><i></i></div><div class="tx"><span>Supermercato<span class="s">Pagamento con carta</span></span><b>−12,40 €</b></div><div class="tx"><span>Bonifico in entrata<span class="s">Da conto personale</span></span><b>+100,00 €</b></div><div class="ok">Transazione da almeno 10 € fatta</div>`,'')},
- {t:'Ricevi 50 € e il tuo codice',p:'Dopo la verifica della banca i 50 € arrivano sul conto o sulla carta; i tempi sono nelle Istruzioni ufficiali. Circa 10 giorni dopo l\'apertura trovi in app anche il tuo codice invito, da condividere con i tuoi amici.',
+ {
   x:scr('',`<div style="text-align:center;margin-top:18px;font-weight:600">Bonus accreditato</div><div class="b50">+50,00 €</div><div style="text-align:center;color:#6a7080">buddy Club 100</div><div class="f" style="margin-top:10px"><small>Il tuo codice invito</small><b style="font-family:var(--mono);letter-spacing:.04em">B26•••••••••</b></div><div class="tx"><span>Bonus invito<span class="s">Accredito</span></span><b style="color:#0f7a4a">+50,00 €</b></div>`,'')}
 ];
 const tabs=document.getElementById('tabs'),sc=document.getElementById('scr'),cnt=document.getElementById('cnt'),pw=document.getElementById('phone-wrap');
-tabs.innerHTML=S.map((s,i)=>`<button class="tab" role="tab" type="button" id="tab-${i+1}" aria-selected="${i===0}" tabindex="${i===0?0:-1}" aria-controls="phone-wrap"><span class="k">${i+1}</span><b>${s.t}</b><span class="x">${s.p}</span></button>`).join('');
-sc.insertAdjacentHTML('beforeend',S.map((s,i)=>`<div class="view${i===0?' on':''}">${s.x}</div>`).join(''));
-const tb=[...tabs.children],vw=[...sc.querySelectorAll('.view')];let cur=0;
-pw.setAttribute('aria-label','Schermata illustrata: '+S[0].t);
-function go(i,focus){
- i=(i+S.length)%S.length;
+sc.insertAdjacentHTML('beforeend',S.map((s,i)=>`<div class="view${i===0?' on':''}" aria-hidden="true">${s.x}</div>`).join(''));
+const li=[...tabs.children],tb=li.map(l=>l.querySelector('.tb')),vw=[...sc.querySelectorAll('.view')],mob=matchMedia('(max-width:860px)');let cur=0,prog=0;
+const title=i=>li[i].querySelector('b').textContent;
+function go(i,o={}){
+ i=(i+li.length)%li.length;
  if(i!==cur){
   const fwd=i>cur;
   vw.forEach(v=>v.classList.remove('out'));
   vw[cur].classList.remove('on');if(fwd)vw[cur].classList.add('out');
   vw[i].classList.add('on');
  }
- tb.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
- cur=i;cnt.textContent=`${i+1} / ${S.length}`;pw.setAttribute('aria-label','Schermata illustrata: '+S[i].t);
- if(focus)tb[i].focus({preventScroll:true});
- if(matchMedia('(max-width:860px)').matches)tabs.scrollTo({left:tb[i].offsetLeft-tabs.offsetLeft,behavior:reduce.matches?'auto':'smooth'});
+ li.forEach((l,j)=>{l.classList.toggle('on',j===i);tb[j].setAttribute('aria-expanded',j===i)});
+ cur=i;cnt.textContent=`${i+1} / ${li.length}`;pw.setAttribute('aria-label',`Schermata illustrata del passaggio ${i+1}: ${title(i)}`);
+ if(o.focus)tb[i].focus({preventScroll:true});
+ if(mob.matches&&!o.noScroll){clearTimeout(prog);prog=setTimeout(()=>prog=0,700);tabs.scrollTo({left:li[i].offsetLeft-tabs.offsetLeft,behavior:reduce.matches?'auto':'smooth'})}
 }
-tb.forEach((t,i)=>t.addEventListener('click',e=>{if(e.target.closest('a'))return;go(i)}));
-tabs.addEventListener('keydown',e=>{const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();go(cur+k,true)}});
+tb.forEach((t,i)=>t.addEventListener('click',()=>go(i)));
+tabs.addEventListener('keydown',e=>{
+ if(!e.target.classList.contains('tb'))return;
+ const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
+ if(k){e.preventDefault();go(cur+k,{focus:true})}
+ else if(e.key==='Home'){e.preventDefault();go(0,{focus:true})}
+ else if(e.key==='End'){e.preventDefault();go(li.length-1,{focus:true})}
+});
 document.getElementById('prev').addEventListener('click',()=>go(cur-1));
 document.getElementById('next').addEventListener('click',()=>go(cur+1));
+/* on phones the steps scroll sideways: keep phone and counter in step with the card in view */
+if('IntersectionObserver' in window){
+ const sio=new IntersectionObserver(es=>{if(!mob.matches||prog)return;es.forEach(e=>{if(e.isIntersecting){const i=li.indexOf(e.target);if(i!==cur)go(i,{noScroll:true})}})},{root:tabs,threshold:.6});
+ li.forEach(l=>sio.observe(l));
+}
+go(0,{noScroll:true});
 
 /* calculator */
 const am=document.getElementById('amici'),tot=document.getElementById('tot'),amn=document.getElementById('amn');
-am.addEventListener('input',()=>{const n=+am.value;amn.textContent=n;tot.textContent=`${Math.min(n*50,5000).toLocaleString('it-IT')} €`});
+const eur=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €';
+am.addEventListener('input',()=>{const n=+am.value,v=eur(Math.min(n*50,5000));amn.textContent=n;tot.textContent=v;am.setAttribute('aria-valuetext',`${n} ${n===1?'amico':'amici'}, ${v}`)});
 
-/* faq */
-const F=[
- ['Il conto ha un costo?','Il conto Genius buddy ha canone 0 € e la carta di debito MyOne digitale è gratis. La carta fisica costa 3,50 € di emissione più 5,70 € di spedizione. Bonifici SEPA online e prelievi agli ATM UniCredit sono a 0 €.'],
- ['Se poi non mi piace, chiuderlo costa?','No. Per legge puoi chiudere il conto corrente quando vuoi, senza penali e senza spese di chiusura (art. 120-bis del Testo unico bancario). La chiusura si chiede all\'assistenza buddy.'],
- ['Anche io avrò un codice invito?','Sì. Circa 10 giorni dopo l\'apertura del conto o della carta trovi il tuo codice nell\'app (serve un saldo contabile di almeno 0 €). Per ogni amico che lo usa e fa la spesa da 10 € ricevete 50 € a testa, fino a 5.000 €.'],
- ['Vale anche la carta Genius Pay?','Sì, il bonus vale sia per il conto Genius buddy sia per la carta ricaricabile con IBAN Genius Pay, se non sei già cliente buddy.'],
- ['Ho dimenticato di inserire il codice','Il codice va inserito durante la richiesta di apertura e dopo non si può aggiungere. Prova a chiedere all\'assistenza in chat, ma il bonus non è garantito.'],
- ['Quando arriva il bonus?','Dopo la spesa da almeno 10 € e la verifica della banca. I tempi precisi sono nelle Istruzioni ufficiali della promozione.'],
- ['Tu cosa ci guadagni?','Anche io ricevo 50 € per ogni amico che apre il conto con il mio codice e fa la spesa da 10 €. È giusto che tu lo sappia.']
-];
-const pl='<span class="pl"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>';
-document.getElementById('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}${pl}</summary><p>${f[1]}</p></details>`).join('');
 
 /* m17 toast */
 function toast(m,ms=3200){
@@ -610,14 +646,16 @@ function toast(m,ms=3200){
 async function copy(b){
  let ok=false;
  try{await navigator.clipboard.writeText(C);ok=true}catch(e){
+  const back=document.activeElement;
   try{const t=document.createElement('textarea');t.value=C;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}
+  if(back&&back.focus)back.focus({preventScroll:true});
  }
  if(ok){
   if(b.classList.contains('cp')){b.classList.add('on');b.setAttribute('aria-label','Copiato');clearTimeout(b._t);b._t=setTimeout(()=>{b.classList.remove('on');b.setAttribute('aria-label','Copia codice invito')},1600)}
   else{const t=b.querySelector('.t');t.textContent='Copiato';clearTimeout(b._t);b._t=setTimeout(()=>t.textContent='Copia codice',1600)}
   toast('Codice copiato: incollalo nel campo del codice invito');
  }else{
-  const s=document.querySelector('.cbot code'),r=document.createRange();r.selectNodeContents(s);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);
+  const box=b.closest('.cbot')||document.querySelector('#card .cbot'),s=box.querySelector('code'),r=document.createRange();box.scrollIntoView({block:'center',behavior:'auto'});r.selectNodeContents(s);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);
   toast('Codice selezionato: copialo tenendo premuto');
  }
 }
