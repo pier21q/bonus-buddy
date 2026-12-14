@@ -2,10 +2,11 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bonus buddy 50 euro</title>
 <meta name="description" content="Apri il conto buddy con il mio codice invito B2601MBUDF9CIO e ricevi 50 € dopo una spesa da 10 €. Guida passo passo, costi e domande frequenti.">
-<meta name="theme-color" content="#0a0c10">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0c10" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://pier21q.github.io/bonus-buddy/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
@@ -22,7 +23,7 @@
 <link rel="apple-touch-icon" href="icona.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&family=Spline+Sans+Mono:wght@500..600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0a0c10);
@@ -30,156 +31,261 @@
 --ink:light-dark(#0a0c10,#f2f3f6);
 --soft:light-dark(#525866,#a3a9b6);
 --line:light-dark(rgb(10 12 16/.1),rgb(255 255 255/.1));
+--line2:light-dark(rgb(10 12 16/.3),rgb(255 255 255/.3));
 --acc:#3358ff;--acc2:light-dark(#2244e0,#7d95ff);
 --night:#0a0c10;
+--raise:light-dark(#0a0c10,#161a23);
+--pop:light-dark(#ffffff,#1b1f29);
+--tint:light-dark(#eef2ff,#141a33);
 --ok:light-dark(#0f7a4a,#4ad39a);
 --ease:cubic-bezier(.22,1,.36,1);
+--pad:max(5vw,16px);
 --sans:Onest,system-ui,sans-serif;--mono:"Spline Sans Mono",ui-monospace,Menlo,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;scrollbar-color:var(--soft) var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:76px;scrollbar-color:var(--soft) var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 ::selection{background:var(--acc);color:#fff}
 h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
-h1{font-size:clamp(40px,1.6rem + 4.2vw,72px)}
+h1{font-size:clamp(38px,1.15rem + 5.4vw,72px)}
 h2{font-size:clamp(32px,1.2rem + 2.8vw,52px)}
 h3{font-size:22px;letter-spacing:-.02em;line-height:1.2}
-p{margin:0}
+p{margin:0;text-wrap:pretty}
 a{color:inherit;text-underline-offset:3px}
+button{font-family:inherit;color:inherit}
 :focus-visible{outline:2.5px solid var(--acc2);outline-offset:3px;border-radius:8px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.band{padding-block:clamp(64px,9vw,128px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(64px,9vw,128px);padding-inline:var(--pad)}
+.band.t0{padding-top:0}
 .wrap{max-width:1200px;margin:0 auto}
 .lead{font-size:clamp(17px,1rem + .35vw,20px);color:var(--soft);max-width:34em}
-.note{font-size:14px;color:var(--soft)}
+.note{font-size:14px;line-height:1.5;color:var(--soft)}
 svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* buttons */
-.btn{position:relative;font:600 17px/1 var(--sans);min-height:54px;padding:0 26px;border-radius:999px;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;transition:transform .18s var(--ease),background-color .2s,box-shadow .25s var(--ease),border-color .2s}
+.btn{position:relative;font:600 17px/1 var(--sans);min-height:54px;padding:0 26px;border-radius:999px;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;white-space:nowrap;transition:transform .18s var(--ease),background-color .2s,box-shadow .25s var(--ease),border-color .2s}
 .btn .t{display:inline-flex;gap:10px;align-items:center;transition:transform .18s var(--ease)}
+.btn svg{transition:transform .25s var(--ease)}
 .btn:active{transform:scale(.97)}
 .btn.pri{background:var(--acc);color:#fff;box-shadow:0 8px 20px -10px rgb(10 12 16/.35)}
-.btn.sec{border-color:var(--line);background:var(--bg);color:var(--ink)}
+.btn.sec{border-color:var(--line2);background:var(--bg);color:var(--ink)}
 .btn.inv{background:#fff;color:#0a0c10}
 @media(hover:hover) and (pointer:fine){
  .btn.pri:hover{background:#2448f0;box-shadow:0 14px 28px -12px rgb(10 12 16/.4)}
+ .btn.pri:hover .ar{transform:translateX(3px)}
  .btn.sec:hover{border-color:var(--ink)}
+ .btn.sec:hover .dn{transform:translateY(3px)}
  .btn.inv:hover{background:#e9ecff}}
+.btn.pri:focus-visible .ar{transform:translateX(3px)}
+.btn.sec:focus-visible .dn{transform:translateY(3px)}
+
+/* copy controls: m6 icon swap, m3 label swap */
+.sw{display:inline-grid;place-items:center}
+.sw svg{grid-area:1/1;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:opacity .2s,transform .22s var(--ease),filter .2s}
+.sw .b,.cpd.sw .a,.cpd>.sw .a{opacity:0;transform:scale(.25);filter:blur(4px)}
+.cpd.sw .b,.cpd>.sw .b{opacity:1;transform:none;filter:none}
+.m3{display:inline-grid}
+.m3>span{grid-area:1/1;transition:opacity .2s,transform .25s var(--ease),filter .2s}
+.m3>[data-s=done],.cpd .m3>[data-s=idle]{opacity:0;filter:blur(3px)}
+.m3>[data-s=done]{transform:translateY(60%)}
+.cpd .m3>[data-s=idle]{transform:translateY(-60%)}
+.cpd .m3>[data-s=done]{opacity:1;transform:none;filter:none}
+.code{font:600 15px/1 var(--mono);letter-spacing:.04em;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 8px 0 16px;border-radius:999px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap;transition:transform .18s var(--ease),border-color .2s}
+.code:active{transform:scale(.97)}
+.code .sw{width:28px;height:28px;border-radius:50%;background:var(--bg2);transition:background-color .2s,color .2s}
+.code .sw svg{width:15px;height:15px}
+.code.cpd .sw{background:var(--ok);color:var(--bg)}
+@media(hover:hover) and (pointer:fine){.code:hover{border-color:var(--ink)}}
+html:not(.js) .cp,html:not(.js) .code .sw{display:none}
+html:not(.js) .code{padding-right:16px;cursor:text}
+html:not(.js) .rg{display:none}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:20;padding:14px max(5vw,16px);transition:padding .25s var(--ease),background-color .25s,border-color .25s;border-bottom:1px solid transparent}
-.nav.s{padding-block:9px;background:rgb(255 255 255/.85);background:light-dark(rgb(255 255 255/.72),rgb(10 12 16/.7));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:16px}
-.brand{font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav{position:sticky;top:0;z-index:20;padding:10px var(--pad);padding-top:max(10px,env(safe-area-inset-top))}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgb(255 255 255/.9);background:light-dark(rgb(255 255 255/.76),rgb(10 12 16/.74));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border-bottom:1px solid var(--line);opacity:0;transition:opacity .25s}
+.nav.s::before{opacity:1}
+.nav .wrap{display:flex;align-items:center;gap:12px;min-height:44px}
+.brand{font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;min-height:44px}
 .brand i{width:28px;height:28px;border-radius:9px;background:var(--night);display:grid;place-items:center;color:#fff;font:700 15px var(--sans);font-style:normal;box-shadow:inset 0 0 0 1px rgb(255 255 255/.15)}
-.chip{font-size:13px;font-weight:500;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 11px;white-space:nowrap}
-.nav .sp{flex:1}
-.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-@media(max-width:640px){.nav .chip{display:none}}
+.pers{font-size:12px;line-height:1.3;font-weight:500;color:var(--soft);margin-left:auto;text-align:right}
+.pers span{display:block}
+.nav .sp,.nav .code,.nav .btn{display:none}
+@media(min-width:721px){
+ .pers{margin-left:6px;text-align:left}
+ .nav .sp{display:block;flex:1}
+ .nav .code{display:inline-flex}
+ .nav .btn{display:inline-flex;min-height:44px;padding:0 20px;font-size:15px}}
+@media(min-width:1000px){
+ .pers{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:5px 11px;white-space:nowrap}
+ .pers span{display:inline}}
 
 /* hero */
-.hero{padding-top:clamp(28px,5vw,64px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"a s" "b s";column-gap:clamp(40px,6vw,88px);align-items:end}
-.ha{grid-area:a}.hb{grid-area:b;align-self:start}.stage{grid-area:s;align-self:center}
-.hero h1 em{font-style:normal;color:var(--acc2)}
-.hero .lead{margin-top:24px}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:32px;font-size:15px;color:var(--soft)}
-.trust span{display:inline-flex;gap:8px;align-items:center}
+.hero{padding-top:clamp(16px,4vw,56px);padding-bottom:clamp(56px,8vw,112px)}
+.hero .wrap{display:flex;flex-direction:column}
+.hero h1 em{font-style:normal;color:var(--acc2);white-space:nowrap}
+.stage{margin-top:24px;width:100%;max-width:560px}
+.acts{order:1;display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hnote{order:2;margin-top:14px;max-width:34em}
+.hero .lead{order:3;margin-top:28px}
+.trust{order:4;list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;color:var(--soft)}
+.trust li{display:inline-flex;gap:8px;align-items:center}
 .trust svg{width:18px;height:18px;stroke:var(--ok)}
-.hchip{display:none;margin-bottom:18px}
-@media(max-width:640px){.hchip{display:inline-block}}
+@media(max-width:520px){.acts{display:grid;gap:10px}}
+@media(min-width:561px) and (max-width:959px){.stage{margin:44px 14px 20px 18px;width:auto}}
+/* two columns: the outer 1fr rows soak up the card's extra height, so the text stack stays tight */
+@media(min-width:960px){
+ .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:1fr repeat(5,auto) 1fr;column-gap:clamp(40px,6vw,88px)}
+ .hero h1{grid-area:2/1;font-size:clamp(48px,5.6vw,72px)}
+ .hero .lead{grid-area:3/1;margin-top:24px}
+ .acts{grid-area:4/1;margin-top:32px}
+ .hnote{grid-area:5/1;margin-top:16px}
+ .trust{grid-area:6/1;margin-top:28px}
+ .stage{grid-area:1/2/8/3;align-self:center;margin-top:0;padding:40px 0;max-width:none}}
 
 /* m13 headline reveal */
 .m13-w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
 .m13-w>span{display:inline-block;transform:translateY(105%);animation:m13 .7s var(--ease) forwards;animation-delay:calc(var(--i)*55ms)}
 @keyframes m13{to{transform:none}}
 
-/* invite card: m1 tilt + m15 glow + spotlight */
-.stage{position:relative;perspective:1000px;padding:28px 0}
-.card{position:relative;isolation:isolate;overflow:clip;border-radius:28px;background:var(--night);color:#fff;padding:clamp(22px,3.4vw,36px);aspect-ratio:1.42;display:flex;flex-direction:column;transform-style:preserve-3d;transition:transform .5s var(--ease);box-shadow:0 40px 80px -36px rgb(10 12 16/.5),0 0 0 1px rgb(255 255 255/.08) inset}
+/* invite card: m1 tilt with depth + m15 glow + border spotlight */
+.stage{position:relative;perspective:1100px}
+.tilt{position:relative;transform-style:preserve-3d;transition:transform .6s var(--ease)}
+.js .tilt{animation:cardin .9s var(--ease) .1s backwards}
+@keyframes cardin{from{opacity:0;transform:translateY(28px) rotateX(14deg)}}
+.card{position:relative;container-type:inline-size;isolation:isolate;overflow:clip;border-radius:28px;background:var(--night);color:#fff;padding:clamp(20px,3.4vw,36px);aspect-ratio:1.42;display:flex;flex-direction:column;box-shadow:0 40px 80px -36px rgb(10 12 16/.5),0 0 0 1px rgb(255 255 255/.08) inset}
 .card::before,.card::after{content:"";position:absolute;z-index:-1;width:75%;aspect-ratio:1;border-radius:50%;filter:blur(48px);opacity:.6;animation:m15 13s ease-in-out infinite alternate}
 .card::before{background:#3358ff;left:-22%;top:-45%}
 .card::after{background:#16c4b0;right:-25%;bottom:-55%;animation-delay:-6s;animation-direction:alternate-reverse;opacity:.42}
 @keyframes m15{50%{transform:translate(38%,20%) scale(1.15)}100%{transform:translate(10%,42%) scale(.9)}}
-.card .spot{position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1px;background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),rgb(255 255 255/.6),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);opacity:0;transition:opacity .3s}
-.card:hover .spot{opacity:1}
-.ctop{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:#c9cfdc}
+.zz,.zz::before,.zz::after,.zz .float{animation-play-state:paused}
+.card .spot{position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1px;background:radial-gradient(280px circle at var(--x,50%) var(--y,0%),rgb(255 255 255/.65),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);opacity:0;transition:opacity .3s}
+@media(hover:hover) and (pointer:fine){.stage:hover .spot{opacity:1}}
+.ctop{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:clamp(12px,3.6vw,14px);white-space:nowrap;color:#c9cfdc}
 .ctop b{color:#fff;font-weight:600}
-.camt{margin-top:auto;font-size:clamp(52px,2rem + 5vw,92px);font-weight:700;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.camt{margin-top:auto;padding-top:16px;font-size:clamp(52px,2rem + 5vw,92px);font-size:clamp(44px,17cqw,92px);font-weight:700;letter-spacing:-.04em;line-height:1;white-space:nowrap}
 .camt small{font-size:.36em;letter-spacing:-.02em;margin-left:8px;color:#c9cfdc;font-weight:600}
+.ccond{display:none;margin-top:6px;font-size:14px;line-height:1.35;color:#c9cfdc}
 .m2-digit{display:inline-block;animation:m2 .5s var(--ease) both}
 @keyframes m2{from{opacity:0;transform:translateY(.4em);filter:blur(3px)}}
-.cbot{display:flex;gap:12px;align-items:center;margin-top:18px;padding:10px 10px 10px 18px;border-radius:18px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12)}
+.cbot{display:flex;gap:12px;align-items:center;margin-top:18px;padding:10px 10px 10px 18px;border-radius:18px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12);transition:background-color .2s}
+.js .cbot{cursor:pointer}
 .cbot div{flex:1}
-.cbot small{display:block;font-size:13px;color:#aab1c0}
-.cbot code{font:600 clamp(16px,1rem + .8vw,22px)/1.2 var(--mono);letter-spacing:.06em;color:#fff;overflow-wrap:anywhere}
-.cp{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:14px;border:0;background:#fff;color:#0a0c10;cursor:pointer;flex:none;transition:transform .18s var(--ease),background-color .2s}
+.cbot small{display:block;font-size:13px;color:#c3c9d6}
+.cbot code{font:600 clamp(15px,4.6vw,22px)/1.3 var(--mono);letter-spacing:.04em;color:#fff;white-space:nowrap}
+.card .cbot code{font-size:clamp(14px,5.6cqw,22px)}
+.cp{width:48px;height:48px;border-radius:12px;border:0;background:#fff;color:#0a0c10;cursor:pointer;flex:none;transition:transform .18s var(--ease),background-color .2s}
 .cp:active{transform:scale(.94)}
-.cp svg{grid-area:1/1;width:20px;height:20px;transition:opacity .2s,transform .22s var(--ease),filter .2s}
-.cp .b,.cp.on .a{opacity:0;transform:scale(.25);filter:blur(4px)}
-.cp.on .b{opacity:1;transform:none;filter:none}
-.cp.on{background:#4ad39a}
-.float{position:absolute;display:flex;gap:10px;align-items:center;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:14px;line-height:1.3;box-shadow:0 18px 40px -20px rgb(10 12 16/.35);animation:fl 6s ease-in-out infinite alternate}
+.cp svg{width:20px;height:20px}
+.cp .b{stroke-width:2.6}
+.cp.cpd{background:#4ad39a}
+@media(hover:hover) and (pointer:fine){.js .cbot:hover{background:rgb(255 255 255/.12)}}
+.float{position:absolute;display:flex;gap:10px;align-items:center;background:var(--pop);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:14px;line-height:1.3;box-shadow:0 18px 40px -20px rgb(10 12 16/.35);transform:translateZ(56px);animation:fl 6s ease-in-out infinite alternate,flin .7s var(--ease) .75s backwards}
 .float b{display:block;font-size:15px}
 .float .dot{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:none}
-.f1{right:-14px;top:0}.f1 .dot{background:rgb(15 122 74/.12);color:var(--ok)}
-.f2{left:-18px;bottom:4px;animation-delay:-3s}.f2 .dot{background:rgb(51 88 255/.12);color:var(--acc2)}
-@keyframes fl{to{transform:translateY(-8px)}}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "s" "b"}.stage{margin-top:12px}}
-@media(max-width:560px){.f2,.f1{display:none}.stage{padding:8px 0}.hb{padding-top:8px}.f1{right:4px}.f2{left:4px}}
+.f1{right:-14px;top:-24px}.f1 .dot{background:rgb(15 122 74/.14);color:var(--ok)}
+.f2{left:-18px;bottom:-20px;animation-delay:-3s,.9s}.f2 .dot{background:rgb(51 88 255/.14);color:var(--acc2)}
+@keyframes fl{to{translate:0 -8px}}
+@keyframes flin{from{opacity:0;scale:.85}}
+@media(min-width:960px){.tilt{transform:rotateX(3deg) rotateY(-8deg)}}
+@media(max-width:560px){.float{display:none}.ccond{display:block}}
 
-/* scroll reveal from a visible state */
-.js .rv{transform:translateY(22px);filter:blur(6px);opacity:.3;transition:transform .7s var(--ease),filter .7s var(--ease),opacity .7s var(--ease);transition-delay:calc(var(--d,0)*70ms)}
-.js .rv.in{transform:none;filter:none;opacity:1}
+/* scroll reveal: only what starts below the fold waits, and only with JS */
+.rv{transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--d,0)*80ms)}
+.rv.wait{opacity:0;transform:translateY(24px)}
 
-/* 3 moves */
-.moves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px);margin-top:clamp(36px,5vw,56px)}
-.mv{padding:28px;border-radius:24px;background:var(--bg2);display:flex;flex-direction:column;gap:10px;min-height:260px}
-.mv .n{font:600 14px var(--mono);color:var(--acc2)}
-.mv h3{font-size:clamp(22px,1rem + .8vw,28px)}
-.mv p{color:var(--soft)}
-.mv .big{margin-top:auto;font-size:clamp(34px,1.4rem + 1.6vw,48px);font-weight:700;letter-spacing:-.04em;line-height:1}
-.mv.hl{background:var(--night);color:#fff}.mv.hl p{color:#b9bfcc}.mv.hl .n{color:#8ea2ff}
-@media(max-width:820px){.moves{grid-template-columns:minmax(0,1fr)}.mv{min-height:0}}
+/* three moves as a timeline */
+.moves{--g:clamp(16px,2vw,24px);list-style:none;padding:0;margin:clamp(32px,5vw,56px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}
+.mv{position:relative;display:grid;grid-template-rows:auto 1fr;gap:18px;--c:#3358ff;--c2:#258ed8}
+.mv:nth-child(2){--c:#258ed8;--c2:#16c4b0}
+.mv:nth-child(3){--c:#16c4b0}
+.mv:not(:last-child)::before{content:"";position:absolute;left:6px;top:11px;width:calc(100% + var(--g));height:2px;border-radius:2px;background:linear-gradient(90deg,var(--c),var(--c2));transform-origin:0 0;transition:transform 1s var(--ease) calc(var(--d,0)*80ms + .3s)}
+.mv.wait::before{transform:scaleX(0)}
+.when{position:relative;display:flex;align-items:center;gap:10px;justify-self:start;font-size:15px;font-weight:600;line-height:24px;padding-right:14px;background:var(--bg)}
+.when::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg);flex:none}
+.mc{padding:28px;border-radius:24px;background:var(--bg2);display:flex;flex-direction:column;gap:10px;min-height:236px}
+.mc h3{font-size:clamp(22px,1rem + .8vw,28px)}
+.mc p{color:var(--soft)}
+.mc .big,.mc .code{margin-top:auto}
+.mc .big{padding-top:8px;font-size:clamp(34px,1.4rem + 1.6vw,48px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.mc .code{align-self:flex-start;margin-top:auto;font-size:clamp(14px,4vw,16px)}
+.mv.hl .mc{position:relative;overflow:clip;isolation:isolate;background:var(--raise);color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255/.08)}
+.mv.hl .mc::before{content:"";position:absolute;z-index:-1;width:70%;aspect-ratio:1;border-radius:50%;background:#16c4b0;filter:blur(56px);opacity:.3;right:-28%;bottom:-48%}
+.mv.hl .mc p{color:#b9bfcc}
+@media(max-width:820px){
+ .moves{grid-template-columns:minmax(0,1fr);gap:28px;padding-left:30px}
+ .mv{gap:12px}
+ .mv:not(:last-child)::before{left:-25px;top:12px;width:2px;height:calc(100% + 28px);background:linear-gradient(var(--c),var(--c2))}
+ .mv.wait::before{transform:scaleY(0)}
+ .when{padding:0;background:none}
+ .when::before{position:absolute;left:-30px;top:6px}
+ .mc{min-height:0;padding:22px}
+ .mc .big,.mc .code{margin-top:6px}}
 
-/* guide: tabs + phone */
+/* guide: steps + phone */
 .guide{background:var(--bg2)}
-.gwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(32px,5vw,80px);align-items:start;margin-top:clamp(32px,5vw,56px)}
+.guide .lead{margin-top:16px}
+.gwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(32px,5vw,80px);align-items:start;margin-top:clamp(28px,5vw,56px)}
 .tabs{display:grid;gap:6px;list-style:none;margin:0;padding:0}
-.tab{border-radius:18px;transition:background-color .2s,box-shadow .25s var(--ease)}
-.tb{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center;padding:14px 18px;border-radius:18px}
+.tab{position:relative;border-radius:18px;transition:background-color .2s,box-shadow .25s var(--ease)}
+.tb{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center;padding:14px 18px;border-radius:18px}
+.js .tb{cursor:pointer}
 .tb:focus-visible{outline:2.5px solid var(--acc2);outline-offset:2px}
-.tab .k{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font:600 14px var(--mono);background:var(--bg);border:1px solid var(--line);color:var(--soft);transition:background-color .2s,color .2s}
-.tab b{font-weight:600;font-size:18px;letter-spacing:-.01em}
+.tab .k{position:relative;z-index:1;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font:600 14px var(--mono);background:var(--bg);border:1px solid var(--line);color:var(--soft);transition:background-color .2s,color .2s,border-color .2s}
+.tab b{font-weight:600;font-size:18px;letter-spacing:-.01em;line-height:1.3}
 .tab .x{color:var(--soft);font-size:16px;padding:0 18px 16px 72px}
-.js .tab:not(.on) .x{display:none}
-.tab .x .w{display:block;margin-top:10px;padding:10px 12px;border-radius:12px;background:rgb(51 88 255/.1);color:var(--ink);font-size:15px}
+.tab .x b{font-size:inherit;color:var(--ink)}
+.tab .x .w{display:block;margin-top:10px;padding:10px 12px;border-radius:12px;background:rgb(51 88 255/.1);color:var(--ink);font-size:15px;line-height:1.45}
+.tab .x .code{margin-top:10px}
 .tab .x a{font-weight:600;color:var(--acc2)}
-.tab.on{background:var(--bg);box-shadow:0 12px 30px -18px rgb(10 12 16/.3)}
-.tab.on .k{background:var(--acc);border-color:var(--acc);color:#fff}
-@media(hover:hover) and (pointer:fine){.tab:not(.on):hover{background:rgb(10 12 16/.04);background:light-dark(rgb(10 12 16/.04),rgb(255 255 255/.04))}}
+.tab .x a svg{width:15px;height:15px;vertical-align:-2px}
+.js .tab.on{background:var(--pop);box-shadow:0 12px 30px -18px rgb(10 12 16/.3)}
+.js .tab.on .k{background:var(--acc);border-color:var(--acc);color:#fff}
+.js .tab.done .k{background:var(--tint);border-color:transparent;color:var(--acc2)}
 .pcol{display:none}
-.js .pcol{position:sticky;top:96px;display:grid;justify-items:center;gap:16px}
 .pnav{display:flex;gap:8px;align-items:center}
-.pnav button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgb(10 12 16/.35);border:1px solid light-dark(rgb(10 12 16/.35),rgb(255 255 255/.35));background:var(--bg)}
+.pnav button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line2);background:var(--bg);transition:transform .18s var(--ease),border-color .2s}
+.pnav button:active{transform:scale(.94)}
 .pnav button:focus-visible{outline:2.5px solid var(--acc2);outline-offset:3px}
 .pnav span{font:500 14px var(--mono);color:var(--soft);min-width:56px;text-align:center}
+@media(hover:hover) and (pointer:fine){
+ .js .tab:not(.on):hover{background:rgb(10 12 16/.04);background:light-dark(rgb(10 12 16/.04),rgb(255 255 255/.04))}
+ .pnav button:hover{border-color:var(--ink)}}
+@media(min-width:861px){
+ .js .tab:not(.on) .x{display:none}
+ .js .tab:not(:last-child)::after{content:"";position:absolute;left:35px;top:54px;bottom:-16px;width:2px;border-radius:2px;background:var(--line);transition:background-color .3s}
+ .js .tab.done:not(:last-child)::after{background:var(--acc)}
+ .js .pcol{position:sticky;top:88px;display:grid;justify-items:center;gap:16px}
+ .pcol .note{text-align:center;max-width:300px}}
 @media(max-width:860px){
- .gwrap{grid-template-columns:minmax(0,1fr)}
- .js .pcol{position:static;order:-1}
- .tabs{grid-auto-flow:column;grid-auto-columns:minmax(80%,1fr);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
- .tab{scroll-snap-align:start;background:var(--bg)}
- .js .tab:not(.on) .x{display:block}
+ .gwrap{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .js .pcol{display:contents}
+ .pcrop{order:1;align-self:stretch;height:clamp(232px,calc(100svh - 430px),336px);overflow:hidden;display:flex;justify-content:center;padding-top:4px;-webkit-mask:linear-gradient(#000 68%,transparent 98%);mask:linear-gradient(#000 68%,transparent 98%)}
+ .pnav{order:2;align-self:center;position:relative;margin-top:-22px}
+ .tabs{order:4;gap:10px;margin-top:16px}
+ .js .tabs{display:flex;align-items:flex-start;gap:12px;margin:16px calc(var(--pad)*-1) 0;padding:0 var(--pad) 8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+ .js .tabs::-webkit-scrollbar{display:none}
+ .js .tabs::after{content:"";flex:0 0 calc(15% - 12px)}
+ .tab{background:var(--pop)}
+ .js .tab{flex:0 0 85%;scroll-snap-align:start}
+ .js .tab.on{box-shadow:none}
  .tab .x{padding-left:18px}
-}
+ .pcol .note{order:3;margin-top:10px;text-align:center;font-size:13px}}
 
-/* phone */
-.phone{width:min(300px,76vw,calc((100svh - 140px) * .48));aspect-ratio:9/18.6;background:#0d0f13;border-radius:46px;padding:11px;box-shadow:0 50px 80px -40px rgb(10 12 16/.55),inset 0 0 0 1.5px rgb(255 255 255/.12),inset 0 0 0 5px #23262d}
+/* phone (illustration, drawn at 300 x 620 and scaled with zoom) */
+.phone{width:300px;aspect-ratio:9/18.6;background:#0d0f13;border-radius:46px;padding:11px;box-shadow:0 50px 80px -40px rgb(10 12 16/.55),inset 0 0 0 1.5px rgb(255 255 255/.12),inset 0 0 0 5px #23262d}
+@media(min-width:861px) and (max-height:839px){.phone{zoom:.88}}
+@media(min-width:861px) and (max-height:759px){.phone{zoom:.78}}
+@media(min-width:861px) and (max-height:689px){.phone{zoom:.68}}
+@media(max-width:860px){.phone{zoom:.8;flex:none}}
 .scr{height:100%;background:#fff;color:#0a0c10;border-radius:36px;overflow:hidden;position:relative;font-size:13px;line-height:1.35}
 .view{position:absolute;inset:0;display:flex;flex-direction:column;opacity:0;transform:translateX(18px) scale(.985);transition:opacity .35s var(--ease),transform .45s var(--ease);pointer-events:none}
 .view.on{opacity:1;transform:none;pointer-events:auto}
 .view.out{transform:translateX(-18px) scale(.985)}
+.view.on .ok::before{animation:pk .45s var(--ease) .3s backwards}
+.view.on .bar i{transform-origin:0 50%;animation:bw .9s var(--ease) .25s backwards}
+.view.on .b50{animation:m2 .6s var(--ease) .2s backwards}
+@keyframes pk{from{transform:scale(.3);opacity:0}}
+@keyframes bw{from{transform:scaleX(0)}}
 .isl{position:absolute;top:10px;left:50%;width:84px;height:24px;margin-left:-42px;background:#0d0f13;border-radius:99px;z-index:2}
 .sb{display:flex;justify-content:space-between;align-items:center;padding:13px 24px 6px;font-weight:600;font-size:13px}
 .sb i{display:inline-block;width:22px;height:11px;border:1.5px solid #0a0c10;border-radius:4px;position:relative}
@@ -209,7 +315,7 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .shots i{background:#f0f1f4;border-radius:12px;display:block}
 .dc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .dc div{aspect-ratio:1.55;border-radius:10px;background:#f1f4ff;border:1.5px dashed #3358ff;display:grid;place-items:center;font-size:11px;color:#2244e0;font-weight:600;text-align:center}
-.oval{width:120px;height:150px;border-radius:50%;border:3px solid #3358ff;margin:4px auto;display:grid;place-items:center;overflow:hidden}
+.oval{width:120px;height:150px;border-radius:50%;border:3px solid #3358ff;margin:4px auto;display:grid;place-items:center;overflow:hidden;flex:none}
 .oval i{width:56px;height:56px;border-radius:50%;background:#dcdfe5;display:block;box-shadow:0 64px 0 18px #dcdfe5;transform:translateY(-14px)}
 .otp{display:flex;gap:6px;justify-content:center}
 .otp i{width:30px;height:38px;border-radius:9px;background:#f2f3f6;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:16px}
@@ -218,63 +324,89 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .cc i{width:32px;height:23px;border-radius:5px;background:linear-gradient(135deg,#e9cf8c,#b8913f);display:block}
 .tx{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #eef0f3}
 .tx .s{color:#6a7080;font-size:11.5px;display:block}
-.bar{height:7px;border-radius:9px;background:#eef0f3;overflow:hidden}.bar i{display:block;height:100%;width:40%;background:#3358ff;border-radius:9px}
-.b50{font-size:52px;font-weight:700;letter-spacing:-.05em;color:#0a0c10;text-align:center;margin:8px 0 2px}
+.bar{height:7px;border-radius:9px;background:#eef0f3;overflow:hidden;flex:none}.bar i{display:block;height:100%;width:40%;background:#3358ff;border-radius:9px}
+.b50{font-size:52px;font-weight:700;letter-spacing:-.04em;color:#0a0c10;text-align:center;margin:8px 0 2px}
 
-/* you're next */
-.next .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+/* your turn */
+.next .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
 .next .lead{margin-top:20px}
 .next ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:14px}
 .next li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
 .next li svg{width:22px;height:22px;stroke:var(--acc2);margin-top:3px}
-.calc{background:var(--night);color:#fff;border-radius:28px;padding:clamp(24px,3.5vw,40px);position:relative;overflow:clip;isolation:isolate}
+.calc{background:var(--raise);color:#fff;border-radius:28px;padding:clamp(24px,3.5vw,40px);position:relative;overflow:clip;isolation:isolate;box-shadow:inset 0 0 0 1px rgb(255 255 255/.08)}
 .calc::before{content:"";position:absolute;z-index:-1;width:70%;aspect-ratio:1;border-radius:50%;background:#3358ff;filter:blur(60px);opacity:.35;right:-25%;top:-35%}
-.calc .tot{font-size:clamp(52px,2rem + 4vw,84px);font-weight:700;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;margin-top:6px}
-.calc label{display:flex;justify-content:space-between;font-size:15px;color:#b9bfcc;margin-top:28px}
-.calc label b{color:#fff;font-variant-numeric:tabular-nums}
-input[type=range]{width:100%;margin:10px 0 0;accent-color:#3358ff;height:44px;cursor:pointer}
-.rows{display:grid;gap:10px;margin-top:18px}
-.rw{display:grid;grid-template-columns:84px minmax(0,1fr) 72px;gap:12px;align-items:center;font-size:14px;color:#b9bfcc}
-.rw .tr{height:10px;border-radius:9px;background:rgb(255 255 255/.1);overflow:hidden}
-.rw .tr i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#3358ff,#16c4b0);min-width:6px}
-.rw b{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+.calc .cap{color:#b9bfcc;font-size:15px}
+.calc .tot{font-size:clamp(52px,2rem + 4vw,84px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-top:6px}
+.calc .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#b9bfcc;margin-top:28px}
+.calc .lab b{color:#fff;font-weight:600;white-space:nowrap}
+.rg{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:4px 0 0;background:transparent;cursor:pointer;--p:.0404}
+.rg::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,#3358ff,#16c4b0) 0 0/calc(14px + var(--p)*(100% - 28px)) 100% no-repeat,rgb(255 255 255/.16)}
+.rg::-moz-range-track{height:8px;border-radius:8px;background:rgb(255 255 255/.16)}
+.rg::-moz-range-progress{height:8px;border-radius:8px;background:linear-gradient(90deg,#3358ff,#16c4b0)}
+.rg::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:28px;height:28px;margin-top:-10px;border:0;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgb(0 0 0/.45);transition:transform .18s var(--ease)}
+.rg::-moz-range-thumb{width:28px;height:28px;border:0;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgb(0 0 0/.45)}
+.rg:active::-webkit-slider-thumb{transform:scale(1.12)}
+.rg:focus-visible{outline:none}
+.rg:focus-visible::-webkit-slider-thumb{outline:2.5px solid #fff;outline-offset:3px}
+.rg:focus-visible::-moz-range-thumb{outline:2.5px solid #fff;outline-offset:3px}
+.pre{display:none;gap:8px;margin-top:14px}
+.js .pre{display:flex}
+.pre button{flex:1;min-height:44px;padding:0;border-radius:12px;border:1px solid rgb(255 255 255/.16);background:rgb(255 255 255/.06);color:#dfe3ec;font:600 15px/1 var(--sans);cursor:pointer;transition:transform .18s var(--ease),background-color .2s,border-color .2s,color .2s}
+.pre button:active{transform:scale(.95)}
+.pre button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0a0c10}
+@media(hover:hover) and (pointer:fine){.pre button:not([aria-pressed=true]):hover{border-color:rgb(255 255 255/.5)}}
+.calc .note{margin-top:16px;color:#b9bfcc}
 @media(max-width:860px){.next .wrap{grid-template-columns:minmax(0,1fr)}}
 
-/* no risk */
+/* no risk + costs */
 .safe{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:start}
-.close{border-radius:28px;padding:clamp(28px,4vw,48px);background:#eef2ff;background:light-dark(#eef2ff,#141a33)}
-.close .warn{margin-top:14px;color:var(--ink)}
-.hnote{margin-top:16px;max-width:34em}
+.close{border-radius:28px;padding:clamp(24px,4vw,48px);background:var(--tint)}
 .close h2 em{font-style:normal;color:var(--acc2)}
 .close p{margin-top:18px;color:var(--soft);max-width:34em}
-.cost{display:grid}
+.close .warn{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;margin-top:16px;color:var(--ink)}
+.close .warn svg{width:22px;height:22px;margin-top:3px;stroke:var(--acc2)}
+.safe h3{font-size:clamp(24px,1rem + 1vw,30px)}
+.cost{display:grid;margin:18px 0 0}
 .cost div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
 .cost div:first-child{border-top:1px solid var(--line)}
-.cost b{font-size:26px;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
-@media(max-width:520px){.cost b{font-size:22px;white-space:normal;flex:none;max-width:45%}}
-.cost b.z{color:var(--ok)}
+.cost dt small{display:block;font-size:14px;color:var(--soft)}
+.cost dd{flex:none;margin:0;font-weight:700;font-size:clamp(20px,1rem + 1vw,26px);letter-spacing:-.03em;white-space:nowrap;text-align:right}
+.cost dd.z{color:var(--ok)}
+.safe .note{margin-top:14px}
 @media(max-width:860px){.safe{grid-template-columns:minmax(0,1fr)}}
 
 /* needs */
-.needs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
-.needs div{padding:24px 24px 24px 0;display:grid;gap:8px;align-content:start}
-.needs div+div{padding-left:24px;border-left:1px solid var(--line)}
+.needs{list-style:none;padding:0;margin:clamp(28px,4vw,44px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.needs li{padding:24px 24px 24px 0;display:grid;gap:8px;align-content:start}
+.needs li+li{padding-left:24px;border-left:1px solid var(--line)}
 .needs svg{width:26px;height:26px;stroke:var(--acc2)}
 .needs b{font-size:18px;letter-spacing:-.01em;line-height:1.3}
-.needs span{color:var(--soft);font-size:15px}
-@media(max-width:900px){.needs{grid-template-columns:repeat(2,minmax(0,1fr))}.needs div:nth-child(3){padding-left:0;border-left:0}.needs div:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:520px){.needs{grid-template-columns:minmax(0,1fr)}.needs div,.needs div+div{padding-left:0;border-left:0}.needs div+div{border-top:1px solid var(--line)}}
+.needs span{color:var(--soft);font-size:15px;line-height:1.5}
+@media(max-width:900px){.needs{grid-template-columns:repeat(2,minmax(0,1fr))}.needs li:nth-child(3){padding-left:0;border-left:0}.needs li:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){
+ .needs{grid-template-columns:minmax(0,1fr)}
+ .needs li,.needs li+li{grid-template-columns:26px minmax(0,1fr);column-gap:14px;row-gap:2px;padding:18px 0;border-left:0}
+ .needs li+li{border-top:1px solid var(--line)}
+ .needs svg{grid-row:span 2;margin-top:1px}
+ .needs span{grid-column:2}}
 
 /* faq */
-.faqw{max-width:860px;margin:clamp(28px,4vw,44px) auto 0}
+.faq2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,5vw,80px);align-items:start}
+.fh .note{margin-top:16px;max-width:26em;font-size:15px}
+.fh a{font-weight:600;color:var(--acc2)}
 details{border-bottom:1px solid var(--line)}
 details:first-child{border-top:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;font-weight:600;font-size:clamp(17px,1rem + .3vw,20px);letter-spacing:-.01em}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font-weight:600;font-size:clamp(17px,1rem + .3vw,20px);line-height:1.35;letter-spacing:-.01em}
 summary::-webkit-details-marker{display:none}
-summary .pl{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;transition:transform .3s var(--ease),background-color .2s,color .2s}
-summary .pl svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.2;fill:none}
-details[open] summary .pl{transform:rotate(45deg);background:var(--ink);color:var(--bg)}
-details p{padding:0 48px 24px 0;color:var(--soft);max-width:46em}
+summary .pl{width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;flex:none;transition:transform .3s var(--ease),background-color .2s,color .2s,border-color .2s}
+summary .pl svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}
+details[open] summary .pl{transform:rotate(45deg);background:var(--ink);border-color:var(--ink);color:var(--bg)}
+@media(hover:hover) and (pointer:fine){summary:hover .pl{border-color:var(--ink)}}
+details p{padding:0 52px 24px 0;color:var(--soft);max-width:46em}
+details[open] p{animation:ans .35s var(--ease)}
+@keyframes ans{from{opacity:0;transform:translateY(-6px)}}
+@media(min-width:901px){.fh{position:sticky;top:96px}}
+@media(max-width:900px){.faq2{grid-template-columns:minmax(0,1fr)}details p{padding-right:0}}
 
 /* end */
 .end{background:var(--night);color:#fff;position:relative;overflow:clip;isolation:isolate;text-align:center}
@@ -284,29 +416,53 @@ details p{padding:0 48px 24px 0;color:var(--soft);max-width:46em}
 .end h2{max-width:14em;margin:0 auto}
 .end .lead{color:#b9bfcc;margin:18px auto 0}
 .end .cbot{max-width:460px;margin:32px auto 0;text-align:left}
-.end .acts{justify-content:center}
-.end .btn.sec{background:transparent;color:#fff;border-color:rgb(255 255 255/.25)}
-footer{padding:36px max(5vw,16px) 48px;font-size:14px;color:var(--soft)}
+.end .acts{justify-content:center;margin-top:20px}
+.end .btn.sec{background:transparent;color:#fff;border-color:rgb(255 255 255/.3)}
+.end .note{margin-top:20px;color:#b9bfcc}
+@media(hover:hover) and (pointer:fine){.end .btn.sec:hover{border-color:#fff}}
+@media(max-width:520px){.end .acts{grid-template-columns:1fr 1fr}.end .acts .inv{grid-column:1/-1}.end .acts .btn{padding:0 12px}}
+footer{padding:36px var(--pad) calc(48px + env(safe-area-inset-bottom));font-size:14px;line-height:1.55;color:var(--soft)}
 footer .wrap{display:grid;gap:10px;max-width:880px}
+
+/* mobile dock: code + open, always under the thumb once the hero is gone */
+.dock{display:none}
+.dcode{all:unset;box-sizing:border-box;cursor:pointer;flex:1;display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 8px 6px 12px;border-radius:14px;background:rgb(255 255 255/.1);transition:transform .18s var(--ease)}
+.dcode:active{transform:scale(.97)}
+.dcode:focus-visible{outline:2.5px solid #fff;outline-offset:2px}
+.dcode .dt{flex:1;display:grid;gap:4px}
+.dcode small{font-size:11.5px;line-height:1;color:#c3c9d6}
+.dcode code{font:600 14px/1 var(--mono);letter-spacing:.02em;white-space:nowrap}
+.dcode .sw{width:28px;height:28px;border-radius:50%;background:rgb(255 255 255/.14);flex:none;transition:background-color .2s,color .2s}
+.dcode .sw svg{width:15px;height:15px}
+.dcode.cpd .sw{background:#4ad39a;color:#0a0c10}
+@media(max-width:720px){
+ .js .dock{position:fixed;z-index:40;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));display:flex;gap:8px;padding:8px;border-radius:22px;background:#0a0c10;background:light-dark(#0a0c10,#1d212b);color:#fff;box-shadow:0 20px 40px -18px rgb(10 12 16/.6),inset 0 0 0 1px rgb(255 255 255/.1);transform:translateY(calc(100% + 28px));opacity:0;visibility:hidden;transition:transform .35s var(--ease),opacity .2s,visibility 0s .35s}
+ .js .dock.on{transform:none;opacity:1;visibility:visible;transition:transform .45s var(--ease),opacity .25s,visibility 0s}
+ .dock .btn{min-height:48px;border-radius:14px;padding:0 16px;font-size:15px;flex:none;box-shadow:none}
+ html.dk{--dk:76px}}
+@media(max-width:350px){.dcode .sw{display:none}.dcode{padding-right:10px}.dock .btn{padding:0 14px}}
 
 /* toast + back to top */
 .toasts{position:fixed;left:50%;bottom:20px;translate:-50% 0;z-index:50;display:flex;flex-direction:column-reverse;gap:8px;width:min(380px,calc(100vw - 32px))}
-.toast{background:var(--ink);color:var(--bg);border-radius:14px;padding:13px 16px;font-weight:500;box-shadow:0 12px 30px rgb(0 0 0/.3);touch-action:pan-y}
-.top{position:fixed;right:16px;bottom:16px;z-index:30;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .3s var(--ease);box-shadow:0 10px 24px -12px rgb(10 12 16/.4)}
+.toast{display:flex;gap:10px;align-items:center;background:var(--ink);color:var(--bg);border-radius:14px;padding:13px 16px;font-size:16px;line-height:1.35;font-weight:500;box-shadow:0 12px 30px rgb(0 0 0/.3);touch-action:pan-y}
+.toast svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:720px){.toasts{bottom:auto;top:calc(64px + env(safe-area-inset-top,0px))}}
+.top{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:30;width:48px;height:48px;border-radius:50%;border:1px solid var(--line2);background:var(--pop);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);translate:0 calc(var(--dk,0px)*-1);pointer-events:none;transition:opacity .25s,transform .3s var(--ease),translate .4s var(--ease);box-shadow:0 10px 24px -12px rgb(10 12 16/.4)}
 .top.on{opacity:1;transform:none;pointer-events:auto}
+.top:active{transform:scale(.94)}
 
-body:has(.top.on) .toasts{bottom:80px}
-.card :focus-visible,.calc :focus-visible,.end :focus-visible,.mv.hl :focus-visible{outline-color:#fff}
+.card :focus-visible,.calc :focus-visible,.end :focus-visible,.mv.hl :focus-visible,.dock :focus-visible{outline-color:#fff}
 @supports not (color:light-dark(#000,#fff)){
- :root{--bg:#fff;--bg2:#f4f5f8;--ink:#0a0c10;--soft:#525866;--line:rgb(10 12 16/.1);--acc2:#2244e0;--ok:#0f7a4a}
- @media(prefers-color-scheme:dark){:root{--bg:#0a0c10;--bg2:#12151b;--ink:#f2f3f6;--soft:#a3a9b6;--line:rgb(255 255 255/.1);--acc2:#7d95ff;--ok:#4ad39a}}
+ :root{--bg:#fff;--bg2:#f4f5f8;--ink:#0a0c10;--soft:#525866;--line:rgb(10 12 16/.1);--line2:rgb(10 12 16/.3);--acc2:#2244e0;--ok:#0f7a4a;--raise:#0a0c10;--pop:#fff;--tint:#eef2ff}
+ @media(prefers-color-scheme:dark){:root{--bg:#0a0c10;--bg2:#12151b;--ink:#f2f3f6;--soft:#a3a9b6;--line:rgb(255 255 255/.1);--line2:rgb(255 255 255/.3);--acc2:#7d95ff;--ok:#4ad39a;--raise:#161a23;--pop:#1b1f29;--tint:#141a33}}
 }
-@supports not (overflow:clip){body{overflow-x:hidden}.card,.calc,.end{overflow:hidden}}
-@media print{.js .rv{opacity:1;filter:none;transform:none}.nav,.top,.toasts{display:none}}
+@supports not (overflow:clip){body{overflow-x:hidden}.card,.calc,.end,.mv.hl .mc{overflow:hidden}}
+@media print{.rv.wait{opacity:1;transform:none}.nav,.top,.toasts,.dock{display:none!important}}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
- *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
- .js .rv{transform:none;filter:none;opacity:1}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
+ .rv.wait{opacity:1;transform:none}
+ .mv.wait::before{transform:none}
 }
 </style>
 </head>
@@ -315,82 +471,91 @@ body:has(.top.on) .toasts{bottom:80px}
 
 <nav class="nav" id="nav" aria-label="Principale">
  <div class="wrap">
-  <a class="brand" href="#top"><i>b</i>Invito buddy</a>
-  <span class="chip">Pagina personale, non è un sito UniCredit</span>
+  <a class="brand" href="#top"><i aria-hidden="true">b</i>Invito buddy</a>
+  <p class="pers">Pagina personale, <span>non è un sito UniCredit</span></p>
   <span class="sp"></span>
-  <button class="btn pri cpy" type="button" id="copy-nav"><span class="t">Copia codice</span></button>
+  <button class="code cpy" type="button"><span class="sr">Copia il codice invito </span>B2601MBUDF9CIO<span class="sw" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+  <a class="btn pri" href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener">Apri il conto</a>
  </div>
 </nav>
 
 <header class="band hero" id="top">
  <div class="wrap">
-  <div class="ha">
-   <span class="chip hchip">Pagina personale, non è un sito UniCredit</span>
-   <h1 id="h1">Apri buddy con il mio codice e ricevi <em>50 €</em></h1>
-  </div>
-  <div class="hb">
-   <p class="lead">Apri il conto Genius buddy o la carta Genius Pay inserendo il mio codice invito, poi paga almeno 10 € con la carta entro 30 giorni. Una volta aperto il conto ricevi anche il tuo codice, per invitare a tua volta i tuoi amici.</p>
-   <div class="acts">
-    <a class="btn pri mag" href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener"><span class="t">Apri il conto <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    <a class="btn sec" href="#guida"><span class="t">Guarda i passaggi</span></a>
-   </div>
-   <p class="note hnote">Vale se dal 2020 non hai avuto rapporti con UniCredit. Anche io ricevo 50 € per ogni amico che usa il mio codice.</p>
-   <div class="trust">
-    <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Canone 0 €</span>
-    <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Chiusura gratis per legge</span>
-    <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Promo fino al 20/01/27</span>
-   </div>
-  </div>
-  <div class="stage">
-   <div class="card" id="card">
-    <span class="spot" aria-hidden="true"></span>
-    <div class="ctop"><span>Invito <b>buddy Club 100</b></span><span>entro il 20/01/27</span></div>
-    <div class="camt"><span id="amt">50,00</span><small>€ di bonus</small></div>
-    <div class="cbot">
-     <div><small>Il mio codice invito</small><code>B2601MBUDF9CIO</code></div>
-     <button class="cp cpy" type="button" id="copy-card" aria-label="Copia codice invito">
-      <svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
-      <svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-     </button>
+  <h1 id="h1">Apri buddy con il mio codice e ricevi <em>50&nbsp;€</em></h1>
+  <div class="stage" id="stage">
+   <div class="tilt" id="tilt">
+    <div class="card" id="card">
+     <span class="spot" aria-hidden="true"></span>
+     <div class="ctop"><span>Invito <b>buddy Club 100</b></span><span>entro il 20/01/27</span></div>
+     <div class="camt"><span id="amt">50,00</span><small>€ di bonus</small></div>
+     <p class="ccond">pagando almeno 10&nbsp;€ con la carta entro 30 giorni</p>
+     <div class="cbot">
+      <div><small>Il mio codice invito</small><code>B2601MBUDF9CIO</code></div>
+      <button class="cp sw cpy" type="button" aria-label="Copia codice invito">
+       <svg class="a" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
+       <svg class="b" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      </button>
+     </div>
     </div>
+    <div class="float f1" aria-hidden="true"><span class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span><b>+50,00 €</b>Bonus accreditato</span></div>
+    <div class="float f2" aria-hidden="true"><span class="dot"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10h18"/></svg></span><span><b>Spesa da 10 €</b>entro 30 giorni</span></div>
    </div>
-   <div class="float f1" aria-hidden="true"><span class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span><b>+50,00 €</b>Bonus accreditato</span></div>
-   <div class="float f2" aria-hidden="true"><span class="dot"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10h18"/></svg></span><span><b>Spesa da 10 €</b>entro 30 giorni</span></div>
   </div>
+  <p class="lead">Apri il conto Genius buddy o la carta Genius Pay con il mio codice invito, poi paga almeno 10&nbsp;€ con la carta entro 30 giorni. Una volta aperto il conto ricevi anche il tuo codice, per invitare i tuoi amici.</p>
+  <div class="acts" id="acts">
+   <a class="btn pri mag" href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener"><span class="t">Apri il conto <svg class="i ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+   <a class="btn sec" href="#guida"><span class="t">Guarda i passaggi <svg class="i dn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+  </div>
+  <p class="note hnote">Vale se dal 2020 non hai avuto rapporti con UniCredit. Anche io ricevo 50&nbsp;€ per ogni amico che usa il mio codice.</p>
+  <ul class="trust">
+   <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Canone 0&nbsp;€</li>
+   <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Chiusura gratis per legge</li>
+   <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Promo fino al 20/01/27</li>
+  </ul>
  </div>
 </header>
 
 <main>
-<section class="band" id="come">
+<section class="band t0" id="come">
  <div class="wrap">
   <h2 class="rv">Tre mosse, poi il bonus è tuo</h2>
-  <div class="moves">
-   <div class="mv rv" style="--d:0"><span class="n">Oggi</span><h3>Apri il conto con il mio codice</h3><p>Dall'app buddy o dal sito, senza andare in filiale. Il codice va inserito durante la richiesta.</p><span class="big">Online</span></div>
-   <div class="mv rv" style="--d:1"><span class="n">Entro 30 giorni</span><h3>Paga almeno 10 € con la carta</h3><p>Una o più spese che arrivano a 10 € in tutto, con la carta MyOne o Genius Pay: in negozio, online o con il wallet.</p><span class="big">10 €</span></div>
-   <div class="mv hl rv" style="--d:2"><span class="n">Entro 90 giorni lavorativi</span><h3>Ricevi 50 € sul conto</h3><p>Il bonus arriva entro 90 giorni lavorativi dalla spesa, se il conto è ancora aperto. Il tuo codice invito lo trovi in app già circa 10 giorni dopo l'apertura.</p><span class="big">+50 €</span></div>
-  </div>
+  <ol class="moves">
+   <li class="mv rv" style="--d:0">
+    <p class="when">Oggi</p>
+    <div class="mc"><h3>Apri il conto con il mio codice</h3><p>Dall'app buddy o dal sito, senza andare in filiale. Il codice va inserito durante la richiesta.</p>
+     <button class="code cpy" type="button"><span class="sr">Copia il codice invito </span>B2601MBUDF9CIO<span class="sw" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button></div>
+   </li>
+   <li class="mv rv" style="--d:1">
+    <p class="when">Entro 30 giorni</p>
+    <div class="mc"><h3>Paga almeno 10&nbsp;€ con la carta</h3><p>Una o più spese che arrivano a 10&nbsp;€ in tutto, con la carta MyOne o Genius Pay: in negozio, online o con il wallet.</p><span class="big" aria-hidden="true">10&nbsp;€</span></div>
+   </li>
+   <li class="mv hl rv" style="--d:2">
+    <p class="when">Entro 90 giorni lavorativi</p>
+    <div class="mc"><h3>Ricevi 50&nbsp;€ sul conto</h3><p>Il bonus arriva entro 90 giorni lavorativi dalla spesa, se il conto è ancora aperto. Il tuo codice invito lo trovi in app già circa 10 giorni dopo l'apertura.</p><span class="big" aria-hidden="true">+50&nbsp;€</span></div>
+   </li>
+  </ol>
  </div>
 </section>
 
 <section class="band guide" id="guida">
  <div class="wrap">
   <h2 class="rv">La guida, schermata per schermata</h2>
-  <p class="lead rv" style="margin-top:16px">Tocca un passaggio per vedere cosa ti aspetta nell'app.</p>
+  <p class="lead rv">Otto passaggi, dal download al bonus: ecco cosa ti aspetta nell'app.</p>
   <div class="gwrap">
    <ol class="tabs" id="tabs" aria-label="Passaggi">
-    <li class="tab on"><button class="tb" type="button" aria-expanded="true" aria-controls="px1"><span class="k" aria-hidden="true">1</span><b>Scarica l'app buddy UniCredit</b></button><div class="x" id="px1">Su <a href="https://apps.apple.com/it/app/buddy-unicredit/id1254438272" target="_blank" rel="noopener">App Store <svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a> o <a href="https://play.google.com/store/apps/details?id=eu.unicredit.internet.buddybank" target="_blank" rel="noopener">Google Play <svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>. Se preferisci il computer, <a href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener">parti dal sito <svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>.</div></li>
-    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px2"><span class="k" aria-hidden="true">2</span><b>Scegli conto o carta</b></button><div class="x" id="px2">Per il bonus valgono sia il conto Genius buddy (canone 0&nbsp;€, carta MyOne inclusa) sia la carta Genius Pay. Il conto si può cointestare, fino a 4 persone.</div></li>
-    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px3"><span class="k" aria-hidden="true">3</span><b>Inserisci il mio codice invito</b></button><div class="x" id="px3">Nel campo del codice invito scrivi o incolla <b>B2601MBUDF9CIO</b>.<span class="w">Va inserito durante la richiesta: dopo non si può più aggiungere.</span></div></li>
-    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px4"><span class="k" aria-hidden="true">4</span><b>Dati e documento</b></button><div class="x" id="px4">Nome, codice fiscale, indirizzo, telefono ed email, poi le foto di un documento italiano valido: carta d'identità elettronica, patente o passaporto.</div></li>
-    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px5"><span class="k" aria-hidden="true">5</span><b>Riconoscimento</b></button><div class="x" id="px5">Con SPID o CIE ID in pochi tocchi. Se non li hai, usi la fotocamera del telefono seguendo le istruzioni dell'app.</div></li>
-    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px6"><span class="k" aria-hidden="true">6</span><b>Firma e attiva la carta</b></button><div class="x" id="px6">Firmi il contratto in digitale seguendo l'app. A conto attivo, la carta MyOne digitale è gratis e la aggiungi subito al wallet; quella fisica costa 3,50&nbsp;€ più 5,70&nbsp;€ di spedizione.</div></li>
-    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px7"><span class="k" aria-hidden="true">7</span><b>Paga almeno 10 € entro 30 giorni</b></button><div class="x" id="px7">Con la carta MyOne o Genius Pay, entro 30 giorni dall'apertura o dall'emissione della carta: in negozio, online o con Apple Pay, Google Pay o Samsung Pay. Valgono anche più spese che insieme arrivano a 10&nbsp;€; bonifici e ricariche non contano.</div></li>
-    <li class="tab"><button class="tb" type="button" aria-expanded="false" aria-controls="px8"><span class="k" aria-hidden="true">8</span><b>Ricevi 50 € e il tuo codice</b></button><div class="x" id="px8">I 50&nbsp;€ arrivano sul conto o sulla carta entro 90 giorni lavorativi dalla spesa, solo se il conto è ancora aperto in quel momento: non chiuderlo prima.<span class="w">Il tuo codice invito lo trovi in app circa 10 giorni dopo l'apertura, da condividere con i tuoi amici.</span></div></li>
+    <li class="tab on"><button class="tb" type="button" aria-controls="px1"><span class="k" aria-hidden="true">1</span><b>Scarica l'app buddy UniCredit</b></button><div class="x" id="px1">Su <a href="https://apps.apple.com/it/app/buddy-unicredit/id1254438272" target="_blank" rel="noopener">App Store <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a> o <a href="https://play.google.com/store/apps/details?id=eu.unicredit.internet.buddybank" target="_blank" rel="noopener">Google Play <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>. Se preferisci il computer, <a href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener">parti dal sito <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-controls="px2"><span class="k" aria-hidden="true">2</span><b>Scegli conto o carta</b></button><div class="x" id="px2">Per il bonus valgono sia il conto Genius buddy (canone 0&nbsp;€, carta MyOne inclusa) sia la carta Genius Pay. Il conto si può cointestare, fino a 4 persone.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-controls="px3"><span class="k" aria-hidden="true">3</span><b>Inserisci il mio codice invito</b></button><div class="x" id="px3">Nel campo del codice invito scrivi o incolla il mio:<br><button class="code cpy" type="button"><span class="sr">Copia il codice invito </span>B2601MBUDF9CIO<span class="sw" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button><span class="w">Va inserito durante la richiesta: dopo non si può più aggiungere.</span></div></li>
+    <li class="tab"><button class="tb" type="button" aria-controls="px4"><span class="k" aria-hidden="true">4</span><b>Dati e documento</b></button><div class="x" id="px4">Nome, codice fiscale, indirizzo, telefono ed email, poi le foto di un documento italiano valido: carta d'identità elettronica, patente o passaporto.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-controls="px5"><span class="k" aria-hidden="true">5</span><b>Riconoscimento</b></button><div class="x" id="px5">Con SPID o CIE ID in pochi tocchi. Se non li hai, usi la fotocamera del telefono seguendo le istruzioni dell'app.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-controls="px6"><span class="k" aria-hidden="true">6</span><b>Firma e attiva la carta</b></button><div class="x" id="px6">Firmi il contratto in digitale seguendo l'app. A conto attivo, la carta MyOne digitale è gratis e la aggiungi subito al wallet; quella fisica costa 3,50&nbsp;€ più 5,70&nbsp;€ di spedizione.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-controls="px7"><span class="k" aria-hidden="true">7</span><b>Paga almeno 10&nbsp;€ entro 30 giorni</b></button><div class="x" id="px7">Con la carta MyOne o Genius Pay, entro 30 giorni dall'apertura o dall'emissione della carta: in negozio, online o con Apple Pay, Google Pay o Samsung Pay. Valgono anche più spese che insieme arrivano a 10&nbsp;€; bonifici e ricariche non contano.</div></li>
+    <li class="tab"><button class="tb" type="button" aria-controls="px8"><span class="k" aria-hidden="true">8</span><b>Ricevi 50&nbsp;€ e il tuo codice</b></button><div class="x" id="px8">I 50&nbsp;€ arrivano sul conto o sulla carta entro 90 giorni lavorativi dalla spesa, solo se il conto è ancora aperto in quel momento: non chiuderlo prima.<span class="w">Il tuo codice invito lo trovi in app circa 10 giorni dopo l'apertura, da condividere con i tuoi amici.</span></div></li>
    </ol>
    <div class="pcol">
-    <div class="phone" role="img" id="phone-wrap" aria-label="Schermata illustrata del passaggio"><div class="scr" id="scr"><div class="isl"></div></div></div>
-    <div class="pnav"><button type="button" id="prev" aria-label="Passaggio precedente"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span id="cnt">1 / 8</span><button type="button" id="next" aria-label="Passaggio successivo"><svg class="i" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
-    <p class="note" style="text-align:center;max-width:300px">Schermate illustrate con dati di esempio: l'app vera può essere diversa.</p>
+    <div class="pcrop"><div class="phone" role="img" id="phone-wrap" aria-label="Schermata illustrata del passaggio"><div class="scr" id="scr"><div class="isl"></div></div></div></div>
+    <div class="pnav"><button type="button" id="prev" aria-label="Passaggio precedente"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span id="cnt">1 / 8</span><button type="button" id="next" aria-label="Passaggio successivo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <p class="note">Schermate illustrate con dati di esempio: l'app vera può essere diversa.</p>
    </div>
   </div>
  </div>
@@ -400,67 +565,73 @@ body:has(.top.on) .toasts{bottom:80px}
  <div class="wrap">
   <div class="rv">
    <h2>Poi tocca a te invitare</h2>
-   <p class="lead">Una volta aperto il conto ricevi anche tu il tuo codice invito personale. Lo condividi con i tuoi amici e ricevete 50 € a testa per ognuno che apre buddy e paga almeno 10 € con la carta.</p>
+   <p class="lead">Una volta aperto il conto ricevi anche tu il tuo codice invito personale. Lo condividi con i tuoi amici e ricevete 50&nbsp;€ a testa per ognuno che apre buddy e paga almeno 10&nbsp;€ con la carta.</p>
    <ul>
-    <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Il codice compare nell'app circa 10 giorni dopo l'apertura del conto o della carta.</span></li>
-    <li><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M7 12h4"/></svg><span>È visibile solo se il saldo contabile è almeno 0 €.</span></li>
-    <li><svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><span>Massimo 5.000 € di bonus, cioè 100 amici invitati.</span></li>
-    <li><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Vale per gli amici che aprono entro il 20/01/27: i codici vengono dati fino al 17/01/27, salvo proroghe.</span></li>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Il codice compare nell'app circa 10 giorni dopo l'apertura del conto o della carta.</span></li>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M7 12h4"/></svg><span>È visibile solo se il saldo contabile è almeno 0&nbsp;€.</span></li>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><span>Massimo 5.000&nbsp;€ di bonus, cioè 100 amici invitati.</span></li>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Vale per gli amici che aprono entro il 20/01/27: i codici vengono dati fino al 17/01/27, salvo proroghe.</span></li>
    </ul>
   </div>
   <div class="calc rv" style="--d:1">
-   <span style="color:#b9bfcc;font-size:15px">Quanto puoi ricevere invitando</span>
-   <div class="tot" id="tot">250 €</div>
-   <label for="amici">Amici che aprono il conto <b id="amn">5</b></label>
-   <input type="range" id="amici" min="1" max="100" value="5" aria-valuetext="5 amici, 250 €">
-   <div class="rows" aria-hidden="true">
-    <div class="rw"><span>1 amico</span><span class="tr"><i style="width:1%"></i></span><b>50 €</b></div>
-    <div class="rw"><span>10 amici</span><span class="tr"><i style="width:10%"></i></span><b>500 €</b></div>
-    <div class="rw"><span>100 amici</span><span class="tr"><i style="width:100%"></i></span><b>5.000 €</b></div>
+   <span class="cap">Quanto puoi ricevere invitando</span>
+   <div class="tot" id="tot">250&nbsp;€</div>
+   <div class="lab"><label for="amici">Amici che aprono il conto</label><b id="amn">5 amici</b></div>
+   <input class="rg" type="range" id="amici" min="1" max="100" value="5" aria-valuetext="5 amici, 250 €">
+   <div class="pre" role="group" aria-label="Scegli quanti amici">
+    <button type="button" data-n="1" aria-pressed="false" aria-label="1 amico, 50 €">1</button>
+    <button type="button" data-n="5" aria-pressed="true" aria-label="5 amici, 250 €">5</button>
+    <button type="button" data-n="10" aria-pressed="false" aria-label="10 amici, 500 €">10</button>
+    <button type="button" data-n="50" aria-pressed="false" aria-label="50 amici, 2.500 €">50</button>
+    <button type="button" data-n="100" aria-pressed="false" aria-label="100 amici, 5.000 €">100</button>
    </div>
+   <p class="note">50&nbsp;€ per ogni amico, fino a 100 amici.</p>
   </div>
  </div>
 </section>
 
-<section class="band" id="costi" style="padding-top:0">
+<section class="band t0" id="costi">
  <div class="wrap safe">
   <div class="close rv">
    <h2>Non ti piace? Lo chiudi <em>gratis</em>.</h2>
    <p>Per legge puoi chiudere un conto corrente quando vuoi, senza penali e senza spese di chiusura (art. 120-bis del Testo unico bancario).</p>
-   <p class="warn"><b>Ma aspetta il bonus.</b> I 50 € arrivano entro 90 giorni lavorativi dalla spesa e solo se il conto è ancora aperto in quel momento: se lo chiudi prima, li perdi.</p>
+   <p class="warn"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Ma aspetta il bonus.</b> I 50&nbsp;€ arrivano entro 90 giorni lavorativi dalla spesa e solo se il conto è ancora aperto in quel momento: se lo chiudi prima, li perdi.</span></p>
   </div>
   <div class="rv" style="--d:1">
-   <h3 style="font-size:clamp(24px,1rem + 1vw,30px)">Quanto costa tenerlo</h3>
-   <div class="cost" style="margin-top:18px">
-    <div><span>Canone del conto Genius buddy</span><b class="z">0 €</b></div>
-    <div><span>Carta di debito MyOne digitale</span><b class="z">0 €</b></div>
-    <div><span>Bonifici SEPA online e prelievi agli ATM UniCredit</span><b class="z">0 €</b></div>
-    <div><span>Carta fisica: emissione + spedizione</span><b>3,50&nbsp;€ + 5,70&nbsp;€</b></div>
-   </div>
-   <p class="note" style="margin-top:14px">Dati dal sito buddy, letti il 14/12/2026. Il resto è nel foglio informativo ufficiale.</p>
+   <h3>Quanto costa tenerlo</h3>
+   <dl class="cost">
+    <div><dt>Canone del conto Genius buddy</dt><dd class="z">0&nbsp;€</dd></div>
+    <div><dt>Carta di debito MyOne digitale</dt><dd class="z">0&nbsp;€</dd></div>
+    <div><dt>Bonifici SEPA online e prelievi agli ATM UniCredit</dt><dd class="z">0&nbsp;€</dd></div>
+    <div><dt>Carta fisica <small>emissione + spedizione</small></dt><dd>3,50&nbsp;€ + 5,70&nbsp;€</dd></div>
+   </dl>
+   <p class="note">Dati dal sito buddy, letti il 14/12/2026. Il resto è nel foglio informativo ufficiale.</p>
   </div>
  </div>
 </section>
 
-<section class="band" id="requisiti" style="padding-top:0">
+<section class="band t0" id="requisiti">
  <div class="wrap">
   <h2 class="rv">Cosa ti serve</h2>
-  <div class="needs rv">
-   <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><b>Maggiorenne, residente in Italia</b><span>e senza rapporti con UniCredit dal 01/01/2020</span></div>
-   <div><svg class="i" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18h2"/></svg><b>Smartphone o PC</b><span>con internet, un numero di telefono e un'email</span></div>
-   <div><svg class="i" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx="8.5" cy="12" r="2.5"/><path d="M14 10h4M14 14h4"/></svg><b>Documento italiano valido</b><span>carta d'identità elettronica, patente o passaporto (la carta cartacea non vale più dal 03/08/26)</span></div>
-   <div><svg class="i" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="11" r="3"/></svg><b>SPID o CIE ID</b><span>oppure la fotocamera per il riconoscimento</span></div>
-  </div>
+  <ul class="needs rv">
+   <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><b>Maggiorenne, residente in Italia</b><span>e senza rapporti con UniCredit dal 01/01/2020</span></li>
+   <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18h2"/></svg><b>Smartphone o PC</b><span>con internet, un numero di telefono e un'email</span></li>
+   <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx="8.5" cy="12" r="2.5"/><path d="M14 10h4M14 14h4"/></svg><b>Documento italiano valido</b><span>carta d'identità elettronica, patente o passaporto (la carta cartacea non vale più dal 03/08/26)</span></li>
+   <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="11" r="3"/></svg><b>SPID o CIE ID</b><span>oppure la fotocamera per il riconoscimento</span></li>
+  </ul>
  </div>
 </section>
 
-<section class="band" id="domande" style="padding-top:0">
- <div class="wrap">
-  <h2 class="rv" style="text-align:center">Domande frequenti</h2>
-  <div class="faqw" id="faq">
+<section class="band t0" id="domande">
+ <div class="wrap faq2">
+  <div class="fh rv">
+   <h2>Domande frequenti</h2>
+   <p class="note">In caso di dubbio fanno fede le <a href="https://www.unicredit.it/content/dam/ucpublic/it/footer/doc/Manifestazioni%20a%20premio/MGM_buddy_club_100-new.pdf" target="_blank" rel="noopener">Istruzioni ufficiali</a> della promozione.</p>
+  </div>
+  <div class="faqw rv" id="faq" style="--d:1">
    <details><summary>Chi può avere il bonus?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Chi è maggiorenne, residente in Italia e dal 01/01/2020 non ha avuto rapporti con UniCredit: non solo buddy, anche un conto UniCredit classico esclude dal bonus. Sono esclusi anche i dipendenti del gruppo UniCredit.</p></details>
    <details><summary>Il conto ha un costo?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Il conto Genius buddy ha canone 0&nbsp;€ e la carta di debito MyOne digitale è gratis. La carta fisica costa 3,50&nbsp;€ di emissione più 5,70&nbsp;€ di spedizione. Bonifici SEPA online e prelievi agli ATM UniCredit sono a 0&nbsp;€.</p></details>
-   <details><summary>Quali spese valgono per i 10 €?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Pagamenti con la carta MyOne o Genius Pay in negozio, online o con Apple Pay, Google Pay e Samsung Pay, entro 30 giorni dall'apertura. Anche più spese, purché arrivino a 10&nbsp;€ in tutto. Bonifici, giroconti e ricariche non contano.</p></details>
+   <details><summary>Quali spese valgono per i 10&nbsp;€?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Pagamenti con la carta MyOne o Genius Pay in negozio, online o con Apple Pay, Google Pay e Samsung Pay, entro 30 giorni dall'apertura. Anche più spese, purché arrivino a 10&nbsp;€ in tutto. Bonifici, giroconti e ricariche non contano.</p></details>
    <details><summary>Quando arriva il bonus?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Entro 90 giorni lavorativi dalla spesa, sul conto o sulla carta, a patto che siano ancora aperti e non bloccati in quel momento (Istruzioni ufficiali, paragrafo 6).</p></details>
    <details><summary>Se poi non mi piace, chiuderlo costa?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>No. Per legge puoi chiudere il conto corrente quando vuoi, senza penali e senza spese di chiusura (art. 120-bis del Testo unico bancario). Però aspetta il bonus: arriva entro 90 giorni lavorativi dalla spesa e solo se il conto è ancora aperto.</p></details>
    <details><summary>Anche io avrò un codice invito?<span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Sì. Una volta aperto il conto o la carta, circa 10 giorni dopo trovi il tuo codice nell'app (serve un saldo contabile di almeno 0&nbsp;€). Per ogni amico che lo usa e paga almeno 10&nbsp;€ con la carta ricevete 50&nbsp;€ a testa, fino a 5.000&nbsp;€. La promozione finisce il 20/01/27 e i codici vengono dati fino al 17/01/27, salvo proroghe.</p></details>
@@ -477,9 +648,9 @@ body:has(.top.on) .toasts{bottom:80px}
   <p class="lead">Lo incolli nel campo del codice invito durante la richiesta.</p>
   <div class="cbot">
    <div><small>Il mio codice invito</small><code>B2601MBUDF9CIO</code></div>
-   <button class="cp cpy" type="button" id="copy-end" aria-label="Copia codice invito">
-    <svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
-    <svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+   <button class="cp sw cpy" type="button" aria-label="Copia codice invito">
+    <svg class="a" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
+    <svg class="b" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
    </button>
   </div>
   <div class="acts">
@@ -487,6 +658,7 @@ body:has(.top.on) .toasts{bottom:80px}
    <a class="btn sec" href="https://apps.apple.com/it/app/buddy-unicredit/id1254438272" target="_blank" rel="noopener"><span class="t">App Store</span></a>
    <a class="btn sec" href="https://play.google.com/store/apps/details?id=eu.unicredit.internet.buddybank" target="_blank" rel="noopener"><span class="t">Google Play</span></a>
   </div>
+  <p class="note">Anche io ricevo 50&nbsp;€ per ogni amico che usa il mio codice.</p>
  </div>
 </section>
 </main>
@@ -498,18 +670,25 @@ body:has(.top.on) .toasts{bottom:80px}
  </div>
 </footer>
 
+<div class="dock" id="dock" inert>
+ <button class="dcode cpy" type="button"><span class="dt"><small class="m3"><span data-s="idle">Copia il codice</span><span data-s="done" aria-hidden="true">Copiato</span></small><code>B2601MBUDF9CIO</code></span><span class="sw" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+ <a class="btn pri" href="https://prodotti-per-te.unicredit.it/workflow/UCX_AOO_GENIUS_UCI?tenant_code=BBB&amp;target_tenant_code=BBB" target="_blank" rel="noopener">Apri il conto</a>
+</div>
 <div class="toasts" aria-live="polite" id="toasts"></div>
-<button class="top" type="button" id="totop" aria-label="Torna su"><svg class="i" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<button class="top" type="button" id="totop" aria-label="Torna su"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
 <script>
 {
 const C='B2601MBUDF9CIO';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const fine=matchMedia('(hover: hover) and (pointer: fine)');
+const small=matchMedia('(max-width: 720px)');
+const hasIO='IntersectionObserver' in window;
 const EASE='cubic-bezier(0.22, 1, 0.36, 1)';
 
 /* m13 headline reveal */
-const h1=document.getElementById('h1');
+const h1=$('#h1');
 if(!reduce.matches){
  const parts=[];
  h1.childNodes.forEach(n=>{if(n.nodeType===3)n.textContent.split(' ').filter(Boolean).forEach(w=>parts.push([w,false]));else parts.push([n.textContent,true])});
@@ -518,30 +697,30 @@ if(!reduce.matches){
 }
 
 /* m2 digits */
-function pop(el,text){
+function pop(el,text,wait=0){
  el.textContent='';const sr=document.createElement('span');sr.className='sr';sr.textContent=text;
  const v=document.createElement('span');v.setAttribute('aria-hidden','true');let n=0;
- for(const ch of text){if(/[0-9.,]/.test(ch)){const s=document.createElement('span');s.className='m2-digit';s.textContent=ch;s.style.animationDelay=`${450+n++*45}ms`;v.append(s)}else v.append(ch)}
+ for(const ch of text){if(/[0-9.,]/.test(ch)){const s=document.createElement('span');s.className='m2-digit';s.textContent=ch;s.style.animationDelay=`${wait+n++*45}ms`;v.append(s)}else v.append(ch)}
  el.append(sr,v);
 }
-if(!reduce.matches)pop(document.getElementById('amt'),'50,00');
+if(!reduce.matches)pop($('#amt'),'50,00',320);
 
-/* m1 tilt + border spotlight on the card */
-const card=document.getElementById('card');
+/* m1 tilt with depth + border spotlight: the card and its chips turn together */
+const stage=$('#stage'),tilt=$('#tilt'),card=$('#card');
 if(fine.matches&&!reduce.matches){
  let fr=0;
- card.addEventListener('pointermove',e=>{cancelAnimationFrame(fr);fr=requestAnimationFrame(()=>{
-  const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-  card.style.transition='transform .1s linear';card.style.transform=`rotateX(${-y*9}deg) rotateY(${x*9}deg)`;
-  card.style.setProperty('--x',`${(x+.5)*100}%`);card.style.setProperty('--y',`${(y+.5)*100}%`);
+ stage.addEventListener('pointermove',e=>{cancelAnimationFrame(fr);fr=requestAnimationFrame(()=>{
+  const r=stage.getBoundingClientRect(),c=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  tilt.style.transition='transform .12s linear';tilt.style.transform=`rotateX(${-y*10}deg) rotateY(${x*12}deg)`;
+  card.style.setProperty('--x',`${e.clientX-c.left}px`);card.style.setProperty('--y',`${e.clientY-c.top}px`);
  })},{passive:true});
- card.addEventListener('pointerleave',()=>{cancelAnimationFrame(fr);card.style.transition='';card.style.transform=''});
+ stage.addEventListener('pointerleave',()=>{cancelAnimationFrame(fr);tilt.style.transition='';tilt.style.transform=''});
 }
 
 /* magnetic buttons */
 if(fine.matches&&!reduce.matches){
- document.querySelectorAll('.mag').forEach(b=>{
-  const t=b.querySelector('.t');let fr=0;
+ $$('.mag').forEach(b=>{
+  const t=$('.t',b);let fr=0;
   b.addEventListener('pointermove',e=>{cancelAnimationFrame(fr);fr=requestAnimationFrame(()=>{
    const r=b.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);
    b.style.transition='transform .12s linear';b.style.transform=`translate(${Math.max(-12,Math.min(12,dx*.3))}px,${Math.max(-10,Math.min(10,dy*.3))}px)`;
@@ -552,17 +731,34 @@ if(fine.matches&&!reduce.matches){
 }
 
 /* sticky nav + back to top */
-const nav=document.getElementById('nav'),totop=document.getElementById('totop');let tk=false;
-const onS=()=>{nav.classList.toggle('s',scrollY>24);totop.classList.toggle('on',scrollY>innerHeight);tk=false};
+const nav=$('#nav'),totop=$('#totop');let tk=false;
+const onS=()=>{nav.classList.toggle('s',scrollY>8);totop.classList.toggle('on',scrollY>innerHeight);tk=false};
 addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(onS)},{passive:true});onS();
-totop.addEventListener('click',()=>{scrollTo({top:0,behavior:reduce.matches?'auto':'smooth'});document.querySelector('.brand').focus({preventScroll:true})});
+totop.addEventListener('click',()=>{scrollTo({top:0,behavior:reduce.matches?'auto':'smooth'});$('.brand').focus({preventScroll:true})});
 
-/* scroll reveal */
-const rvs=document.querySelectorAll('.rv');
-if('IntersectionObserver' in window&&!reduce.matches){
- const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -10% 0px'});
- rvs.forEach(el=>io.observe(el));
-}else rvs.forEach(el=>el.classList.add('in'));
+/* scroll reveal: hide only what is still below the fold, show it once when it arrives.
+   The root reaches far above the viewport, so anything a jump skips over is shown too. */
+if(hasIO&&!reduce.matches){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.remove('wait');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'100000px 0px -8% 0px'});
+ const vh=innerHeight;
+ $$('.rv').forEach(el=>{if(el.getBoundingClientRect().top>vh*.92){el.classList.add('wait');io.observe(el)}});
+}
+
+/* pause the endless glows while they are off screen */
+if(hasIO){
+ const pio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('zz',!e.isIntersecting)));
+ $$('#stage,#card,#fine').forEach(el=>pio.observe(el));
+}
+
+/* mobile dock: shows after the hero buttons, steps aside at the final band */
+const dock=$('#dock');
+if(hasIO){
+ let past=false,end=false;
+ const upd=()=>{const on=past&&!end;dock.classList.toggle('on',on);dock.inert=!on;document.documentElement.classList.toggle('dk',on)};
+ /* roots stretched far below / far above the viewport, so a jump that skips an element still counts */
+ new IntersectionObserver(([e])=>{past=!e.isIntersecting;upd()},{rootMargin:'0px 0px 100000px 0px'}).observe($('#acts'));
+ new IntersectionObserver(([e])=>{end=e.isIntersecting;upd()},{rootMargin:'100000px 0px -96px 0px'}).observe($('#fine'));
+}
 
 /* guide */
 const sb='<div class="sb"><span>9:41</span><i></i></div>';
@@ -587,10 +783,10 @@ const S=[
  {
   x:scr('',`<div style="text-align:center;margin-top:18px;font-weight:600">Bonus accreditato</div><div class="b50">+50,00 €</div><div style="text-align:center;color:#6a7080">buddy Club 100</div><div class="f" style="margin-top:10px"><small>Il tuo codice invito</small><b style="font-family:var(--mono);letter-spacing:.04em">B26•••••••••</b></div><div class="tx"><span>Bonus invito<span class="s">Accredito</span></span><b style="color:#0f7a4a">+50,00 €</b></div>`,'')}
 ];
-const tabs=document.getElementById('tabs'),sc=document.getElementById('scr'),cnt=document.getElementById('cnt'),pw=document.getElementById('phone-wrap');
+const tabs=$('#tabs'),sc=$('#scr'),cnt=$('#cnt'),pw=$('#phone-wrap');
 sc.insertAdjacentHTML('beforeend',S.map((s,i)=>`<div class="view${i===0?' on':''}" aria-hidden="true">${s.x}</div>`).join(''));
-const li=[...tabs.children],tb=li.map(l=>l.querySelector('.tb')),vw=[...sc.querySelectorAll('.view')],mob=matchMedia('(max-width:860px)');let cur=0,prog=0;
-const title=i=>li[i].querySelector('b').textContent;
+const li=[...tabs.children],tb=li.map(l=>$('.tb',l)),vw=$$('.view',sc),mob=matchMedia('(max-width:860px)');let cur=0,prog=0;
+const title=i=>$('b',tb[i]).textContent;
 function go(i,o={}){
  i=(i+li.length)%li.length;
  if(i!==cur){
@@ -599,10 +795,13 @@ function go(i,o={}){
   vw[cur].classList.remove('on');if(fwd)vw[cur].classList.add('out');
   vw[i].classList.add('on');
  }
- li.forEach((l,j)=>{l.classList.toggle('on',j===i);tb[j].setAttribute('aria-expanded',j===i)});
+ /* on phones every step is open in its own card, so "expanded" is only stated on the desktop list */
+ li.forEach((l,j)=>{l.classList.toggle('on',j===i);l.classList.toggle('done',j<i);
+  if(mob.matches)tb[j].removeAttribute('aria-expanded');else tb[j].setAttribute('aria-expanded',j===i);
+  if(j===i)tb[j].setAttribute('aria-current','step');else tb[j].removeAttribute('aria-current')});
  cur=i;cnt.textContent=`${i+1} / ${li.length}`;pw.setAttribute('aria-label',`Schermata illustrata del passaggio ${i+1}: ${title(i)}`);
  if(o.focus)tb[i].focus({preventScroll:true});
- if(mob.matches&&!o.noScroll){clearTimeout(prog);prog=setTimeout(()=>prog=0,700);tabs.scrollTo({left:li[i].offsetLeft-tabs.offsetLeft,behavior:reduce.matches?'auto':'smooth'})}
+ if(mob.matches&&!o.noScroll){clearTimeout(prog);prog=setTimeout(()=>prog=0,700);tabs.scrollTo({left:li[i].offsetLeft-li[0].offsetLeft,behavior:reduce.matches?'auto':'smooth'})}
 }
 tb.forEach((t,i)=>t.addEventListener('click',()=>go(i)));
 tabs.addEventListener('keydown',e=>{
@@ -612,37 +811,55 @@ tabs.addEventListener('keydown',e=>{
  else if(e.key==='Home'){e.preventDefault();go(0,{focus:true})}
  else if(e.key==='End'){e.preventDefault();go(li.length-1,{focus:true})}
 });
-document.getElementById('prev').addEventListener('click',()=>go(cur-1));
-document.getElementById('next').addEventListener('click',()=>go(cur+1));
+$('#prev').addEventListener('click',()=>go(cur-1));
+$('#next').addEventListener('click',()=>go(cur+1));
 /* on phones the steps scroll sideways: keep phone and counter in step with the card in view */
-if('IntersectionObserver' in window){
+if(hasIO){
  const sio=new IntersectionObserver(es=>{if(!mob.matches||prog)return;es.forEach(e=>{if(e.isIntersecting){const i=li.indexOf(e.target);if(i!==cur)go(i,{noScroll:true})}})},{root:tabs,threshold:.6});
  li.forEach(l=>sio.observe(l));
 }
+mob.addEventListener('change',()=>go(cur,{noScroll:!mob.matches}));
 go(0,{noScroll:true});
 
 /* calculator */
-const am=document.getElementById('amici'),tot=document.getElementById('tot'),amn=document.getElementById('amn');
-const eur=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €';
-am.addEventListener('input',()=>{const n=+am.value,v=eur(Math.min(n*50,5000));amn.textContent=n;tot.textContent=v;am.setAttribute('aria-valuetext',`${n} ${n===1?'amico':'amici'}, ${v}`)});
-
+const am=$('#amici'),tot=$('#tot'),amn=$('#amn'),pre=$$('.pre button');
+const eur=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €';
+function setN(n,anim){
+ const v=eur(Math.min(n*50,5000)),who=`${n} ${n===1?'amico':'amici'}`;
+ am.value=n;am.style.setProperty('--p',(n-1)/99);am.setAttribute('aria-valuetext',`${who}, ${v}`);
+ amn.textContent=who;
+ if(anim&&!reduce.matches)pop(tot,v);else tot.textContent=v;
+ pre.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===n));
+}
+am.addEventListener('input',()=>setN(+am.value));
+pre.forEach(b=>b.addEventListener('click',()=>setN(+b.dataset.n,true)));
+setN(+am.value);
 
 /* m17 toast */
-function toast(m,ms=3200){
- const r=document.getElementById('toasts');r.querySelectorAll('.toast').forEach(t=>t.remove());
- const t=document.createElement('div');t.className='toast';t.textContent=m;r.append(t);
- if(!reduce.matches)t.animate([{transform:'translateY(100%)',opacity:0},{transform:'none',opacity:1}],{duration:350,easing:EASE});
+const okIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+function toast(m,ms=3200,icon=''){
+ const r=$('#toasts');$$('.toast',r).forEach(t=>t.remove());
+ const t=document.createElement('div');t.className='toast';t.innerHTML=icon;t.append(m);r.append(t);
+ const from=small.matches?'-120%':'100%';
+ if(!reduce.matches)t.animate([{transform:`translateY(${from})`,opacity:0},{transform:'none',opacity:1}],{duration:350,easing:EASE});
  let gone=false;
  const bye=(dx=0)=>{if(gone)return;gone=true;if(reduce.matches)return t.remove();
-  t.animate([{transform:`translateX(${dx}px)`,opacity:1},{transform:dx?`translateX(${Math.sign(dx)*400}px)`:'translateY(30%)',opacity:0}],{duration:220,easing:EASE}).onfinish=()=>t.remove()};
+  t.animate([{transform:`translateX(${dx}px)`,opacity:1},{transform:dx?`translateX(${Math.sign(dx)*400}px)`:`translateY(${small.matches?'-30%':'30%'})`,opacity:0}],{duration:220,easing:EASE}).onfinish=()=>t.remove()};
  setTimeout(()=>bye(),ms);
  let sx=null,dx=0;
  t.addEventListener('pointerdown',e=>{sx=e.clientX;t.setPointerCapture(e.pointerId)});
  t.addEventListener('pointermove',e=>{if(sx===null)return;dx=e.clientX-sx;t.style.transform=`translateX(${dx}px)`});
  t.addEventListener('pointerup',()=>{if(Math.abs(dx)>80)bye(dx);else t.style.transform='';sx=null;dx=0});
+ t.addEventListener('pointercancel',()=>{t.style.transform='';sx=null;dx=0});
 }
 
-/* copy with m6 icon swap */
+/* copy: m6 icon swap on every control, m3 label swap in the dock */
+function mark(b,on){
+ b.classList.toggle('cpd',on);
+ if(b.hasAttribute('aria-label'))b.setAttribute('aria-label',on?'Copiato':'Copia codice invito');
+ const idle=$('[data-s=idle]',b),done=$('[data-s=done]',b);
+ if(idle){idle.toggleAttribute('aria-hidden',on);done.toggleAttribute('aria-hidden',!on)}
+}
 async function copy(b){
  let ok=false;
  try{await navigator.clipboard.writeText(C);ok=true}catch(e){
@@ -651,15 +868,16 @@ async function copy(b){
   if(back&&back.focus)back.focus({preventScroll:true});
  }
  if(ok){
-  if(b.classList.contains('cp')){b.classList.add('on');b.setAttribute('aria-label','Copiato');clearTimeout(b._t);b._t=setTimeout(()=>{b.classList.remove('on');b.setAttribute('aria-label','Copia codice invito')},1600)}
-  else{const t=b.querySelector('.t');t.textContent='Copiato';clearTimeout(b._t);b._t=setTimeout(()=>t.textContent='Copia codice',1600)}
-  toast('Codice copiato: incollalo nel campo del codice invito');
+  mark(b,true);clearTimeout(b._t);b._t=setTimeout(()=>mark(b,false),1800);
+  toast('Codice copiato: incollalo nel campo del codice invito',3200,okIcon);
  }else{
-  const box=b.closest('.cbot')||document.querySelector('#card .cbot'),s=box.querySelector('code'),r=document.createRange();box.scrollIntoView({block:'center',behavior:'auto'});r.selectNodeContents(s);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);
+  const box=b.closest('.cbot')||$('#card .cbot'),s=$('code',box),r=document.createRange();box.scrollIntoView({block:'center',behavior:'auto'});r.selectNodeContents(s);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);
   toast('Codice selezionato: copialo tenendo premuto');
  }
 }
-document.querySelectorAll('.cpy').forEach(b=>b.addEventListener('click',()=>copy(b)));
+$$('.cpy').forEach(b=>b.addEventListener('click',()=>copy(b)));
+/* the whole code row is a tap target, the button inside stays the real control */
+$$('.cbot').forEach(box=>box.addEventListener('click',e=>{if(e.target.closest('button')||String(getSelection()))return;copy($('.cpy',box))}));
 }
 </script>
 </body>
